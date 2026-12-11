@@ -1,0 +1,39 @@
+{
+ "samacheer-class-6-english-english-term-1-pdf": {"pdf": "class-6/english/english/term-1.pdf", "end": ["Texts for Listening"], "lessons": [
+  [1,"Prose","Sea Turtles"],[1,"Poem","The Crocodile"],[1,"Supplementary","The Friendship"],
+  [2,"Prose","When the Trees Walked"],[2,"Poem","Trees"],[2,"Supplementary","The Apple Tree and the Farmer"],
+  [3,"Prose","A Visitor from Distant Lands"],[3,"Poem","I Dream of Spices"],[3,"Supplementary","Stone Soup"]]},
+ "samacheer-class-6-english-english-term-2-pdf": {"pdf": "class-6/english/english/term-2.pdf", "end": ["Texts for Listening"], "lessons": [
+  [1,"Prose","Sports Stars"],[1,"Poem","Team Work"],[1,"Supplementary","Think to Win"],
+  [2,"Prose","Trip to Ooty"],[2,"Poem","From a Railway Carriage"],[2,"Supplementary","Gulliver's Travel"]]},
+ "samacheer-class-6-english-english-term-3-pdf": {"pdf": "class-6/english/english/term-3.pdf", "end": ["Texts for Listening"], "lessons": [
+  [1,"Prose","Who Owns the Water?"],[1,"Poem","Indian Seasons"],[1,"Supplementary","A Childhood in Malabar"],
+  [2,"Prose","That Sunday Morning"],[2,"Poem","A Tragic Story"],[2,"Supplementary","Brought to Book"],
+  [3,"Play","The Jungle Book"]]},
+ "samacheer-class-7-english-english-term-1-pdf": {"pdf": "class-7/english/english/term-1.pdf", "end": ["Texts for Listening"], "lessons": [
+  [1,"Prose","Eidgah"],[1,"Poem","The Computer Swallowed Grandma"],[1,"Supplementary","On Monday Morning"],
+  [2,"Prose","The Wind on Haunted Hill"],[2,"Poem","The Listeners"],[2,"Supplementary","The Red-Headed League"],
+  [3,"Prose","A Prayer to the Teacher"],[3,"Poem","Your Space"],[3,"Supplementary","Taking the Bully by the Horns"]]},
+ "samacheer-class-7-english-english-term-2-pdf": {"pdf": "class-7/english/english/term-2.pdf", "end": ["Texts for Listening"], "lessons": [
+  [1,"Prose","Adventures of Don Quixote"],[1,"Poem","The Age of Chivalry"],[1,"Supplementary","Alice in Wonderland"],
+  [2,"Prose","The Last Stone Carver"],[2,"Poem","Wandering Singers"],[2,"Supplementary","Naya - The Home of Chitrakaars"]]},
+ "samacheer-class-7-english-english-term-3-pdf": {"pdf": "class-7/english/english/term-3.pdf", "end": ["Texts for Listening"], "lessons": [
+  [1,"Prose","Journey by Train"],[1,"Poem","Sea Fever"],[1,"Supplementary","Sindbad - My First Voyage"],
+  [2,"Prose","A Story of Self Sacrifice and Bravery"],[2,"Poem","Courage"],[2,"Supplementary","Man Overboard"],
+  [3,"Play","Jane Eyre"]]},
+ "samacheer-class-8-english-english-book-pdf": {"pdf": "class-8/english/english/book.pdf", "end": ["Texts for Listening","Listening Text"], "lessons": [
+  [1,"Prose","The Nose-Jewel"],[1,"Poem","Special Hero"],[1,"Supplementary","The Woman on Platform 8"],
+  [2,"Prose","Hobby Turns into a Successful Career"],[2,"Poem","My Hobby: Reading"],[2,"Supplementary","A Hunter Turned Naturalist"],
+  [3,"Prose","Sir Isaac Newton - The Ingenious Scientist"],[3,"Poem","Making Life Worth While"],[3,"Supplementary","The Three Questions"],
+  [4,"Prose","My Reminiscence"],[4,"Poem","A Thing of Beauty"],[4,"Supplementary","Crossing the River"],
+  [5,"Prose","Being Safe"],[5,"Poem","Fire Work Night"],[5,"Supplementary","When Instinct Works"],
+  [6,"Prose","Friendship"],[6,"Poem","Lessons in Life"],[6,"Supplementary","Homeless Man and his Friends"],
+  [7,"Prose","Cyber Safety"],[7,"Poem","My Computer Needs a Break"],[7,"Supplementary","The Mystery of the Cyber Friend"],
+  [8,"Play","Jack and the Beanstalk"]]},
+ "samacheer-class-8-science-english-book-pdf": {"pdf": "class-8/science/english/book.pdf", "end": ["Glossary"], "lessons": [
+  [1,"","Measurement"],[2,"","Force and Pressure"],[3,"","Light"],[4,"","Heat"],[5,"","Electricity"],[6,"","Sound"],[7,"","Magnetism"],
+  [8,"","Universe and Space Science"],[9,"","Matter around us"],[10,"","Changes around us"],[11,"","Air"],[12,"","Atomic Structure"],
+  [13,"","Water"],[14,"","Acids and Bases"],[15,"","Chemistry in Everyday Life"],[16,"","Microorganisms"],[17,"","Plant Kingdom"],
+  [18,"","Organisation of Life"],[19,"","Movements in Animals"],[20,"","Reaching the Age of Adolescence"],
+  [21,"","Crop Production and Management"],[22,"","Conservation of Plants and Animals"],[23,"","Libre Office Calc"]]}
+}

@@ -1,0 +1,1 @@
+require('../contentQaGate.test.js');

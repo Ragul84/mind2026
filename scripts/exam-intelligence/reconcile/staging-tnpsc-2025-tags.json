@@ -1,0 +1,2221 @@
+{
+ "note": "STAGED ONLY - proposed tags, not written to pyq_questions. 64 needs_review rows manually reviewed 2026-12-05.",
+ "rows": [
+  {
+   "id": "tnpsc-group1-prelims-2025-q1",
+   "question": "Which of the statements are true? (i) Octane number increases with chain length. (ii) Cycloalkanes have higher octane nu",
+   "subject": "Science & Technology",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q10",
+   "question": "Assertion [A]: Development of a nation depends on infrastructure facilities. Reason [R]: Transport and communication are",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q100",
+   "question": "Peter got 30% of the maximum marks in an examination and failed by 10 marks. However, Paul who took the same examination",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q101",
+   "question": "Akila scored 80% of marks in an examination. If her score was 576 marks, then find the maximum marks of the examination.",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q102",
+   "question": "Find the next term: 0.5, 0.6, 1.5, 4, 8.9, ___",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Series & Puzzles",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q103",
+   "question": "A, B, C, D, E and F are cousins. No two cousins are of the same age but all have birthdays on the same date. The younges",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Logical Reasoning",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q104",
+   "question": "In a dice, if 2 is adjacent to 3, 5 and 6, then which of the following is necessarily true?",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Logical Reasoning",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q105",
+   "question": "Five girls are sitting in a row. Rosy is not adjacent to Sivanandhini and Abi. Anuradha is not adjacent to Sivanandhini.",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Logical Reasoning",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q106",
+   "question": "One Rutherford is equal to",
+   "subject": "Science & Technology",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q107",
+   "question": "Kessler syndrome refers to",
+   "subject": "Science & Technology",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q108",
+   "question": "Assertion [A]: University students think more critically about the new subjects and situations they encounter. Reason [R",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Logical Reasoning",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q109",
+   "question": "Match the following: (a) Abiotic component (b) Bagasse (c) Carcinogen (d) Carnivorous — 1. The crushed cane after extrac",
+   "subject": "Environment",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q11",
+   "question": "Match the river with its place of rise: (a) The Krishna (b) The Alaknanda (c) The Gandak (d) The Brahmaputra — 1. Garhwa",
+   "subject": "Geography",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q110",
+   "question": "Assertion [A]: Overloading of nitrogen in the environment can cause an imbalance to the natural nitrogen cycle. Reason [",
+   "subject": "Environment",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q111",
+   "question": "Which of the following are caused by an earthquake? (i) Lightning (ii) Landslide (iii) Thundering (iv) Tsunami (v) Flood",
+   "subject": "Geography",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q112",
+   "question": "Match the waste disposal method with the process: (a) Sanitary landfills (b) Incineration (c) Pulverizing (d) Pyrolysis ",
+   "subject": "Environment",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q113",
+   "question": "Choose the incorrect answer about forest types and their species in India: (1) Evergreen forest – Rosewood, Toon, Ebony,",
+   "subject": "Geography",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q114",
+   "question": "Consider the statements on the monsoon and choose the right answer: (i) Most monsoon rainfall is caused by the depressio",
+   "subject": "Geography",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q115",
+   "question": "Match the nationalist papers with their authors: (a) Subramaniya Bharathi (b) Mrs. Annie Besant (c) G. Subramanya Iyer (",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q116",
+   "question": "Match the following: (a) Home Rule Movement (b) Kudi Arasu (c) Women's Swadeshi League (d) Abolition of Devadasi system ",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q117",
+   "question": "Arrange the conquests of Iltutmish in chronological order: (1) Bengal (2) Bilsa Fort (3) Gwalior (4) Ranthambhor",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q118",
+   "question": "Which of the following statements are true about the houses at Mohenjo-daro? (i) It was discovered in Montgomery Distric",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q119",
+   "question": "Pick out the incorrectly paired: (1) Smoke and Ashes: Opium's Hidden Histories – Amitav Ghosh (2) The Golden Road – Will",
+   "subject": "Current Affairs",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q12",
+   "question": "Arrange the following events in chronological order: (i) Ahmedabad Mill Strike (ii) Champaran Satyagraha (iii) Kheda Sat",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q120",
+   "question": "Assertion [A]: In 1946, the Muslim League withdrew its acceptance of the Cabinet Mission Plan. Reason [R]: The Muslim Le",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q121",
+   "question": "Assertion [A]: DMK played a leading role in the anti-Hindi campaign. Reason [R]: It urged people to write under the Tami",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q122",
+   "question": "On 24th September 1932, the Poona Pact was signed between",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q123",
+   "question": "Choose the right matches: (1) Ferozeshah Mehta – Disciple of Gokhale (2) Gopala Krishna Gokhale – Servants of India Soci",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q124",
+   "question": "Match the excavated materials with their excavation place: (a) Shell bangles (b) Ring well (c) Roman coins (d) Silver st",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q125",
+   "question": "Assertion [A]: Muhammad Ghur attacked the fortress of Tabarhind, a strategic point for the Chauhans of Ajmer. Reason [R]",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q126",
+   "question": "Which of the following pairs are correctly matched? 1. Right to Privacy – Justice K.S. Puttaswamy (Retd.) vs. Union of I",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q127",
+   "question": "With reference to the functional items placed within the purview of municipalities, consider: (i) Regulation of slaughte",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q128",
+   "question": "The Union Executive consists of the: 1. Council of Ministers 2. President of India 3. Central Secretariat 4. Vice Presid",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q129",
+   "question": "What is the definition of a child under the POCSO Act?",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q13",
+   "question": "How did education contribute to the Indian Renaissance? (i) Contributed growth of money (ii) Promoting scientific learni",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q130",
+   "question": "Assertion [A]: Every citizen shall have the right to move freely throughout the territory of India or to reside and sett",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q131",
+   "question": "Which of the following statements is incorrect about India's Act East Policy?",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q132",
+   "question": "The objectives of the National Human Rights Commission are: (i) To strengthen the institutional arrangements through whi",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q133",
+   "question": "Match the Act with the year enacted: (a) Medical Termination of Pregnancy Act (b) National Food Security Act (c) Rights ",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q134",
+   "question": "Which of the following is/are correctly paired? 1. Fifth Law Commission – K.V.K. Sundaram 2. Tenth Law Commission – Just",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q135",
+   "question": "Assertion [A]: Art. 121 prohibits any discussion in Parliament with respect to the conduct of any Judge of the Supreme C",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q136",
+   "question": "Assertion [A]: Parliament has exclusive power to make any law with respect to any matter not enumerated in the Concurren",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q137",
+   "question": "Match the Article: (a) Audit and accounts of Panchayats (b) Reservation of seats (c) Elections to the Panchayats (d) Gra",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q138",
+   "question": "The false statements about the legislative powers of the President are: (i) The Punchhi Commission recommended that when",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q139",
+   "question": "Match the following: (a) Justice should not be denied to anyone on grounds of economic or financial setbacks (b) Establi",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q14",
+   "question": "Match the following (Maratha ministers): (a) Peshwa (b) Amatya (c) Sachiva (d) Sumant — 1. Foreign Secretary 2. Chief Mi",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q140",
+   "question": "Which of the following statements is true about Article 21? (i) This article reminds us of one of the famous clauses in ",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q141",
+   "question": "Assertion [A]: Apart from citizens, there are two types of aliens in India, friendly aliens and enemy aliens. Reason [R]",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q142",
+   "question": "Match the parts of the Indian Constitution with their subject-matter: (a) Part XIV (b) Part XV (c) Part XVIII (d) Part X",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q143",
+   "question": "\"Co-operative Societies\" were given constitutional status under",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q144",
+   "question": "Match List I with List II: (a) Jal Jeevan Mission (b) Beti Bachao Beti Padhao (c) Swachh Bharat Abhiyan (d) National Soc",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q145",
+   "question": "Consider the following statements about the Women Helpline. Which statement is incorrect?",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q146",
+   "question": "What are the objectives of the public distribution system? (i) It is based on income status (ii) It focuses on the famil",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q147",
+   "question": "The amount given under the Dr. Muthulakshmi Reddy Maternity Benefit Scheme has been increased since 2018 to Rs. ______.",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q148",
+   "question": "Match the welfare schemes with their beneficiaries: (a) Pradhan Mantri Jan Dhan Yojana (b) MGNREGA (c) Pradhan Mantri Uj",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q149",
+   "question": "Which of the following are incorrectly paired? (1) CDI – Child Development Index (2) ABC – Achievements of Basic Childre",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q15",
+   "question": "Choose the right matches: (a) 'Indian World' journal (b) 'Telegraph' journal (c) 'Bengal Hurkaru' journal (d) 'Calcutta'",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q150",
+   "question": "Who introduced the modified scheme of elementary education which provided part-time learning of hereditary occupations?",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q151",
+   "question": "Choose the right matches: (1) Shyama Prasad Mukherji Rurban Mission – Integrated Cluster Action Plans (2) Saansad Adarsh",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q152",
+   "question": "Which among the following is incorrectly paired? (i) Babu Jagjivan Ram Chhatrawas Yojana – Construction of hostels for S",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q153",
+   "question": "Find the elements of India's climate action: (i) Net-zero emissions by 2070 (ii) Increase non-fossil energy capacity and",
+   "subject": "Environment",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q154",
+   "question": "Assertion [A]: A recent study by the World Health Organization (WHO) commissioned by the Jal Shakti Ministry reported th",
+   "subject": "Science & Technology",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q155",
+   "question": "Match the schemes with their beneficiaries: (a) Kalaignar Magalir Urimai Thittam (b) Tamil Puthalvan (c) Vidiyal Payanam",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q156",
+   "question": "Assertion [A]: The Tamil Nadu Government replaced the Rupee symbol (₹) with the Tamil letter (ரூ) in its budget 2025-26.",
+   "subject": "Current Affairs",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q157",
+   "question": "Match the following (Tamil Nadu districts): (a) District with highest sex ratio (b) District with lowest sex ratio (c) D",
+   "subject": "Geography",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q158",
+   "question": "Tamil Nadu Chief Minister's Solar Powered Green House Scheme (CMSPGHS) was launched for the benefit of the",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q159",
+   "question": "Due to global warming the following ______ are badly affected. (i) Agriculture and Environment (ii) Agriculture and Indu",
+   "subject": "Environment",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q16",
+   "question": "Assertion [A]: Cinema was becoming popular in the 1940s. Reason [R]: Anna could achieve his ideals through cinema artist",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q160",
+   "question": "Which of the following statements are true about the Child Development Index (CDI)? (i) CDI was developed by the 'Save t",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": "National Economy & Planning",
+   "topicSource": "neighbours_6/10",
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q161",
+   "question": "Assertion [A]: The poverty line is determined on the basis of calorie requirements. Reason [R]: The poverty line is the ",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q162",
+   "question": "Arrange the following programmes in chronological order: (1) Pradhan Mantri Awas Yojana – Gramin (2) Deen Dayal Upadhyay",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q163",
+   "question": "The main aim of MUDRA Bank is to ______: (i) Provide financial assistance to develop the health industry (ii) Provide cr",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q164",
+   "question": "Arrange in chronological order: (1) Mahalwari system (2) Ryotwari system (3) Zamindari system (4) Gramdan movement",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q165",
+   "question": "Which of the following statements are true about the Fifteenth Finance Commission? (i) The criterion of demographic perf",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q166",
+   "question": "Identify the correct statements: (a) The rate at which the RBI is willing to borrow from commercial banks is called the ",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": "Banking & Monetary Policy",
+   "topicSource": "neighbours_6/10",
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q167",
+   "question": "Which of the following statements are true about \"NITI Aayog\"? (i) NITI Aayog has been instituted to replace the Plannin",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q168",
+   "question": "Choose the right answer: (i) Ashoka's inscription was found at Brahmagiri. (ii) The Chinnamanur copper plates mention Th",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q169",
+   "question": "Assertion [A]: C.N. Annadurai was fascinated by the Self-Respect Movement and joined the Dravidar Kazhagam party. Reason",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q17",
+   "question": "Which one of the following is correctly matched?",
+   "subject": "History",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Indian National Movement",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q170",
+   "question": "Which of the following statements are true regarding the Vellore Mutiny? (i) The mutiny lasted for eight hours. (ii) The",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q171",
+   "question": "Arrange the following events in chronological order: (1) Periyar published the book 'Pen Yaen Adimaiyanaal'. (2) Periyar",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q172",
+   "question": "Which of the following statements are true about the rationalist marriage system 'Self-Respect Marriage' devised by Peri",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q173",
+   "question": "Assertion [A]: The Justice Party opposed the Home Rule Movement of Annie Besant. Reason [R]: The Justice Party feared th",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q174",
+   "question": "Arrange the following events in chronological order: (1) Kamarajar in Vaikam agitation (2) Thirunelveli riot (3) Madras ",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q175",
+   "question": "Which of the following statements are true about Anjalai Ammal? (1) Anjalai Ammal was pregnant while in prison (2) Anjal",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q176",
+   "question": "Which of the following is incorrectly paired? (1) Sir Thomas Munro – Licensing Act of 1857 (2) Sir Charles Metcalfe – Li",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q177",
+   "question": "Which of the following statements is/are correct about the Vaikam Protest? (1) George Joseph of Kerala acted as the mast",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q178",
+   "question": "Match correctly: (a) Kolliporai coins (b) Peruvaluthi coins (c) Bead making industry (d) Textile industry — 1. Pandya ki",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q179",
+   "question": "Assertion [A]: Archaeological excavations conducted in Pattanam, Ernakulam, Kerala unearthed signs of early Roman trade.",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q18",
+   "question": "In Tuticorin, Tamil Nadu, Subramaniya Siva campaigned for a strike in 1908 during",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q180",
+   "question": "Match the customs with the literature: (a) A custom performed by an unrequited lover (b) A custom of mixing palmyra, sug",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q181",
+   "question": "Which one belongs to the chapter 'Gratitude' in Thirukkural? (i) Self-control of senses, like a tortoise, focussed on re",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": "Tamil Society & Sangam Literature",
+   "topicSource": "neighbours_8/10",
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q182",
+   "question": "Based on the verse of Thiruvalluvar, \"Four ills eschew and virtue reach\", arrange the following human qualities that wil",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q183",
+   "question": "Assertion [A]: A person who thinks that he will not be despised by others. Reason [R]: He will refrain from the thought ",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q184",
+   "question": "Choose the wrong pairs: 1. Thodakku – The ornaments on the neck 2. Andalai Aduppu – Cock shaped 3. Iyavithulam – Weapons",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q185",
+   "question": "Match the excavated sites in Tamil Nadu: (a) Chennai (b) Tanjore (c) Dharmapuri (d) Erode — 1. Mallapadi 2. Kambar Medu ",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q186",
+   "question": "Choose the right matches: 1. In ancient days, it was Tamil culture to conduct marriages on a spread of sand – Akananuru ",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q187",
+   "question": "8 men working 9 hours a day complete a piece of work in 20 days. In how many days can 12 men working 10 hours a day comp",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q188",
+   "question": "Three circles of radius 3.5 cm are placed in such a way that each circle touches the other two. The area of the portion ",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q189",
+   "question": "If the difference between S.I. and C.I. for 3 years at 5% is Rs. 183, then find the principal.",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q19",
+   "question": "Which of the following statements are true? (i) The National Population Policy was promulgated in April 1976. (ii) It in",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q190",
+   "question": "Ramesh deposited Rs. 15,600 in a fixed deposit at 10% per annum simple interest. After every second year he adds his int",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q191",
+   "question": "The salary of A, B and C together amounts to Rs. 33,300. If they spend 80%, 85% and 75% of their respective incomes, the",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q192",
+   "question": "Three numbers are in the ratio 3 : 4 : 5 and their L.C.M. is 2400. The H.C.F. of these numbers is ______.",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q193",
+   "question": "If a, b are two-digit numbers such that HCF(a, b) = 15, then how many pairs are available?",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q194",
+   "question": "Simplify the expression shown below.",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q195",
+   "question": "In an A.P., t₇ − t₄ = 20. Which one of the following is false?",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q196",
+   "question": "Mary is 16 years old. She is 4 times older than her brother. How old will she be when she is twice his age?",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q197",
+   "question": "Pick the odd one out: CGKO : BFJN : AEIM : FDKN",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Series & Puzzles",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q198",
+   "question": "There are 5 machines that make 5 parts in 5 minutes. How long does it take to make 100 parts in 100 machines?",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q199",
+   "question": "When we write like this A1B4C9D16.....Z676, what is the total value of the numbers followed by P and Q?",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Series & Puzzles",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q2",
+   "question": "Match the hormone with the disorder caused: (a) Insulin (b) Thyroxine (c) Glucocorticoids (d) Growth hormone — 1. Cushin",
+   "subject": "Science & Technology",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q20",
+   "question": "Who founded the Satya Shodhak Samaj in 1873?",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q200",
+   "question": "Given below are 4 pictures of a cube. Which number is on the face opposite to 3?",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Logical Reasoning",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q21",
+   "question": "Which among the following was the first Christian Ashram established in the South?",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q22",
+   "question": "The Talaikota Battle was also called ______.",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q23",
+   "question": "Shivaji was crowned as an independent king at",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q24",
+   "question": "In the Indus Valley civilization the major commodities in internal trade consisted of: (1) Cotton (2) Lumber (3) Grain a",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q25",
+   "question": "Which is/are the aims of the \"Theosophical Society\"? (i) Believes in Karma, Yoga and Indian Philosophy. (ii) Universal s",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q26",
+   "question": "Assertion [A]: The zonal councils owe their origin to the Constitution. Reason [R]: The zonal councils are the logical o",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q27",
+   "question": "The Sexual Harassment of Women at Workplace Act was enacted in the year",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q28",
+   "question": "Arrange the following cases in chronological order: 1. Golaknath v/s State of Punjab 2. Keshavananda Bharati v/s State o",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q29",
+   "question": "Match with the year: (a) Preventive Detention Act in India (b) The National Emergencies Act signed into law by President",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q3",
+   "question": "Choose the right matches: (1) Carotenoid – C55H70O5N4Mg (2) Chlorophyll 'a' – C55H72O5N4Mg (3) Chlorophyll 'b' – C55H70O",
+   "subject": "Science & Technology",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q30",
+   "question": "Consider the following statements and choose the correct answer: (i) January 30th is the death anniversary of Annal Gand",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q31",
+   "question": "Assertion [A]: A remarkable difference between China and India was observed regarding mass politics around air pollution",
+   "subject": "Environment",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q32",
+   "question": "Which of the following are the objectives of the Tamil Nadu Safe and Ethical Artificial Intelligence Policy, 2020? (i) T",
+   "subject": "Science & Technology",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q33",
+   "question": "Which is/are the objective(s) of the Right to Information Act 2005? (i) RTI empowers citizens, promotes transparency and",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q34",
+   "question": "Which among the following was the first state in India to constitute an institution of Lok Ayukta?",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q35",
+   "question": "Which of the following statements are true about the Election Commission of India? (i) Conducts elections to Parliament,",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q36",
+   "question": "Match: (a) Article 257(A) (b) Article 131 (c) Article 245(1) (d) Article 275 — 1. Grants-in-aid 2. Judicial proceedings ",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q37",
+   "question": "Choose the correct matches: (i) Fourth Finance Commission – A.K. Chanda (ii) Tenth Finance Commission – Shri K.C. Pant (",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q38",
+   "question": "The financial position of the Panchayat is reviewed under",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q39",
+   "question": "Which of the following statements are true about the qualifications for membership of the state legislature? (i) 25 year",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q4",
+   "question": "The Nobel Prize in Medicine was awarded to Victor Ambros and Gary Ruvkun for their discovery of",
+   "subject": "Current Affairs",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q40",
+   "question": "The Madras Legislative Council was formed by the",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q41",
+   "question": "Arrange the following stages in the enactment of the Budget in ascending order: 1. Voting on demands for grants 2. Passi",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q42",
+   "question": "Consider the Electoral College of the Presidential Election. Which among the following statements is correct?",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q43",
+   "question": "Assertion [A]: Article 51-A does not expressly cast any fundamental duty on the state. Reason [R]: The duty of every cit",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q44",
+   "question": "Which of the following articles on Fundamental Rights is incorrectly paired? 1. Article 12 – Definition of State 2. Arti",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q45",
+   "question": "The word \"union\" in the \"Union of States\" in our Constitution was inspired by the",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q46",
+   "question": "Choose the right matches: 1. Power of High Courts to issue certain writs – Article 226 2. Transfer of certain cases to H",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q47",
+   "question": "Consider the following statements and choose the correct answer: (i) The American Constitution was the first to begin wi",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q48",
+   "question": "State Industries Promotion Corporation of Tamil Nadu (SIPCOT) was established by the Tamil Nadu Government for the devel",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q49",
+   "question": "The scheme \"Pradhan Mantri Janjatiya Unnat Gram Abhiyan\" focuses on: (i) To improve the socio-economic condition of trib",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q5",
+   "question": "Which of the following statements are true about crew selection and training for the \"Gaganyaan Mission\"? (i) Crews are ",
+   "subject": "Science & Technology",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q50",
+   "question": "In 1962, in the wake of the Chinese invasion, which Act was passed? (i) Anti-Secession Act (ii) Anti-Immigration Act (ii",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q51",
+   "question": "Assertion [A]: Social justice basically does not deal with equal social opportunities. Reason [R]: Social justice is non",
+   "subject": "Polity",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q52",
+   "question": "Assertion [A]: The overall policy framework for the social sectors in India is laid out by the Central Government. Reaso",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q53",
+   "question": "Choose the right matches: (i) The first communal order for distribution of appointments among various castes – 1920 (ii)",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q54",
+   "question": "Match the schemes with their beneficiaries: (a) Babu Jagjivan Ram Chhatravas Yojana (b) Atal Vayo Abhyuday Yojana (c) Pr",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q55",
+   "question": "The Justice Party was established in the year 1916 by whom?",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q56",
+   "question": "Arrange the events in chronological order: (1) South Indian Liberal Federation was formed (2) Madras United League was r",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q57",
+   "question": "The following statements are about the Tamil Nadu Government's initiatives. Find the correct statements: (a) Allocation ",
+   "subject": "Current Affairs",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q58",
+   "question": "\"Over half of India's GDP comes from rural India and almost two thirds of rural GDP comes from non-farm activities. Desp",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q59",
+   "question": "Which of the following statements are true about \"The Chief Minister's Breakfast Scheme\"? (i) It has increased student a",
+   "subject": "Current Affairs",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Government Schemes",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q6",
+   "question": "Which of the following statements are correct about PFAS? (i) PFAS is per- and polyfluoroalkyl substances. (ii) It is us",
+   "subject": "Science & Technology",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Environment & Ecology",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q60",
+   "question": "Match the four engines of development in the Budget 2025-2026: (a) 1st Engine (b) 2nd Engine (c) 3rd Engine (d) 4th Engi",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q61",
+   "question": "Which of the following statement(s) are correct about the \"Tamil Pudhalvan\" scheme? (i) Launched in October 2024. (ii) I",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q62",
+   "question": "Why do business firms choose Tamil Nadu as their preferred destination for investment?",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q63",
+   "question": "Name the scheme, a tri-ministerial effort which includes Women and Child Development, Health and Family Welfare and Huma",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q64",
+   "question": "Assertion [A]: During 2001 to 2026, for the states Bihar, Madhya Pradesh, Rajasthan and Uttar Pradesh, the population is",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q65",
+   "question": "Assertion [A]: The demographic dividend is defined as a rise in the rate of economic growth due to a rising share of wor",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q66",
+   "question": "Match the schemes with their main focus: (a) PMGSY (b) DDUGKY (c) NRLM (d) MGNREGA — 1. Focus on rural youth between the",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q67",
+   "question": "Match the water conservation programmes with the states: (a) Andhra Pradesh (b) Bihar (c) Gujarat (d) Haryana — 1. Jal J",
+   "subject": "Environment",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q68",
+   "question": "Assertion [A]: There has been a significant rise in the percentage of labour force engaged in the industrial sector duri",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q69",
+   "question": "Which of the following is not a function of the Finance Commission in India?",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q7",
+   "question": "The biological oxygen demand is the amount of dissolved oxygen required by ______ in water.",
+   "subject": "Environment",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q70",
+   "question": "Which of the following statements is true? (1) Increasing bank rate policy reduces borrowing among businessmen (2) To co",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": "Banking & Monetary Policy",
+   "topicSource": "neighbours_6/10",
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q71",
+   "question": "Match the following: (a) Jawaharlal Nehru (b) S.N. Agarwal (c) J.P. Narayan (d) M.N. Roy — 1. People's plan 2. Sarvodhay",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q72",
+   "question": "The achieved growth rate of the Eleventh Five Year Plan is",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q73",
+   "question": "According to Ragnar Nurkse, the starting point and continuation for development lies in ______.",
+   "subject": "Economy",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q74",
+   "question": "\"When one sees the person who taught, not forgetting what they taught\" — this is dealt with in the Thirukkural chapter",
+   "subject": "General Tamil",
+   "subjectSource": "neighbours_9/10",
+   "topic": "Tamil Society & Sangam Literature",
+   "topicSource": "neighbours_8/10",
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q75",
+   "question": "\"Ozhukkaaraak Kolka Oruvandhan Nenjaththu Azhukkaaru Iladha Iyalpu\". What is the meaning of the word \"Azhukkaaru\"?",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q76",
+   "question": "Pick out the incorrectly paired: (1) 1962 – The Madras State (Alteration of Name) Act was passed by Parliament (2) 1967 ",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q77",
+   "question": "Find the rightly matched pair(s): (1) 1925 – Periyar EVR started the periodical 'Kudi Arasu' (2) 1928 – The English peri",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q78",
+   "question": "Assertion [A]: The Tamil Nadu Women Conference was held on 13.11.1938 at Chennai under the leadership of T. Neelambikai ",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q79",
+   "question": "Match the books/journals with their authors: (a) The Mirror of the Year (b) History of the Justice Party (c) From Sir Th",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q8",
+   "question": "Which of the following is the first Indian geo-stationary satellite?",
+   "subject": "Science & Technology",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q80",
+   "question": "The members of the Justice Party sent to meet the Joint Select Committee in London to finalise the Government of India A",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q81",
+   "question": "Choose the right matches: (1) Krishnabai Nimbkar – Madras Youth League (2) Rukmini Lakshmipathi – President of the Madra",
+   "subject": "History",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Tamil Nadu in Freedom Struggle",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q82",
+   "question": "Assertion [A]: The company asked the Collector of Ramnad to summon Kattabomman to his office at Ramnad. Reason [R]: Katt",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q83",
+   "question": "Arrange the following events in chronological order: (1) Salt Satyagraha (2) Swadeshi Movement (3) Quit India Movement (",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q84",
+   "question": "Identify the person who uttered: \"Nothing can be done without shedding of blood. Japan was prepared to sacrifice 20,000 ",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q85",
+   "question": "Choose the right matches: 1. Porpanaikottai – A Sangam age fort 2. Iron knife – Pallavaram 3. Merchant guild inscription",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q86",
+   "question": "Arrange the different stages of human development: 1. The nomadic stage 2. The pastoral stage 3. The hunting stage 4. Th",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q87",
+   "question": "'The ocean of birth swims, swims and does not join the Lord' – What is the philosophy of this Kural?",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q88",
+   "question": "Thirukkural commentators (Uraiasiriyarkal): (i) Pariperumal (ii) Dharumar (iii) Ki.Va.Ja (iv) Dhandapani Thesigar",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q89",
+   "question": "Assertion [A]: That is the land or country which is free from fierce famine, wasting plague and ravages of enemies. Reas",
+   "subject": "Tamil Nadu Specific",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Tamil Society & Sangam Literature",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "medium",
+   "reviewNote": "English rendering of a Tamil literary text (country free of famine/plague/enemies)"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q9",
+   "question": "Who among the following tribes act as cattle keepers?",
+   "subject": "Geography",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q90",
+   "question": "Which of the following statements are true? 1. All the religions were accepted and appreciated in Thirukkural 2. Every r",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q91",
+   "question": "Arrange the following Thirukkural chapters in order: 1. The goodness of the help to domestic life 2. The possession of l",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q92",
+   "question": "Which book features the series \"Pagaivar pull Aarga\"?",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q93",
+   "question": "Who gave special importance to village administration?",
+   "subject": "History",
+   "subjectSource": "carried_from_replaced_row",
+   "topic": null,
+   "topicSource": null,
+   "status": "proposed"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q94",
+   "question": "Assertion [A]: Some poets live on their prize money. Most of the poets have their own professions; they don't depend on ",
+   "subject": "Tamil Nadu Specific",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Tamil Society & Sangam Literature",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "medium",
+   "reviewNote": "English rendering of a Tamil literary passage about poets and prizes"
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q95",
+   "question": "One man, 3 women and 4 boys can do a piece of work in 96 hours, 2 men and 8 boys can do it in 80 hours, 2 men and 3 wome",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q96",
+   "question": "The diagonal of a rectangle is thrice its smaller side. The ratio of the length to the breadth of the rectangle is",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q97",
+   "question": "If x : 7.5 = 8 : y = 7 : 17.5, find x : y",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q98",
+   "question": "If Rs. 1,600 is divided among P and Q in the ratio 5 : 3, then Q's share is ______.",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group1-prelims-2025-q99",
+   "question": "L.C.M. of (2x² − 3xy)², (4x − 6y)³ and (8x³ − 27y³) is ______?",
+   "subject": "Aptitude & Mental Ability",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Arithmetic & Numerical Ability",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q100",
+   "question": "Identify the figure of speech in the lines given below: No time to see, when woods we pass, / Where squirrels hide their",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Literature",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q11",
+   "question": "Select correct active form for the sentence: \"Our army has been defeated by the enemy\".",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Grammar",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q13",
+   "question": "Which of the following British English words are correctly paired with the American English words? (1) Spanner – Wrench ",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Vocabulary",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q14",
+   "question": "PDA stands for",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Vocabulary",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q153",
+   "question": "Assertion [A]: Space MAITRI is a collaborative space mission between India and Australia. Reason [R]: India aims to lowe",
+   "subject": "Current Affairs",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "International Current Affairs",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q16",
+   "question": "Choose the correct meaning of the given phrasal verb in the context of time: Run out",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Vocabulary",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q18",
+   "question": "Find out the suitable word for the underlined collocation in the following sentence: It rains cats and dogs.",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Vocabulary",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q20",
+   "question": "Which of the following synonyms are incorrectly paired? (1) Gregarious – A person who walks unsteadily (2) Glutton – A p",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Vocabulary",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q22",
+   "question": "Text: E-governance can empower citizens to participate in climate action by providing platforms for feedback, collaborat",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q23",
+   "question": "Maria always carries an umbrella in her bag. Today, despite clear skies, she brought her umbrella to work. What can be i",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q24",
+   "question": "Rearrange the jumbled sentences: (a) Taking a few steps back, the fox jumped and just missed the hanging grapes. (b) Fin",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q28",
+   "question": "Scenario: Ms. Priyanka is seeking assistance and information regarding services for differently-abled individuals in the",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q30",
+   "question": "The process of hiring and managing employees is called",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Vocabulary",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q31",
+   "question": "Passage: Smart home technologies aim to simplify daily life. They offer increased convenience and efficiency. User-frien",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q37",
+   "question": "Passage: The city's rapid expansion led to increased traffic congestion and air pollution. Public transport systems were",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q38",
+   "question": "Passage: The advent of remote work changed employment. Seamless collaboration rose with technology. Flexibility increase",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q39",
+   "question": "Passage: The relentless surge in global temperatures paints a stark picture of our planet's future. Melting glaciers, ra",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q40",
+   "question": "நீங்கள் அவருடன் கிரிக்கெட் விளையாடிக் கொண்டிருந்தீர்களா? Choose the correct English sentence from the options given, whi",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Translation",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q41",
+   "question": "Sentence: The meeting will have been scheduled by the time we arrive. Question: Which of the following Tamil sentences b",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Translation",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q44",
+   "question": "Match the categories in Column A with the words in Column B: (a) Abbreviations (b) Acronyms (c) Homonyms (d) Homophones ",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Vocabulary",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q46",
+   "question": "Choose the correct option: What did the young seagull do, when his parents beckoned to him? (1) He began to swoop (2) He",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Literature",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q47",
+   "question": "Identify the figure of speech in the following poetic line: 'They growl at the rain and they growl at the sun'.",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Literature",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q48",
+   "question": "Which is the largest planet in the Solar system?",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "low",
+   "reviewNote": "General-science fact (largest planet) placed in the English part (Q1-100); owner to confirm part"
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q49",
+   "question": "Choose the correct 'Synonym' by matching Column 'A' and Column 'B': (a) strife (b) endure (c) vain (d) accents — 1. futi",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Vocabulary",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q51",
+   "question": "Choose the correct answers. R.L. Stevenson's famous works are ______. (i) Treasure Island (ii) 'The Lamb' and 'The Tiger",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Literature",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q54",
+   "question": "Identify the Complex Sentence:",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Grammar",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q55",
+   "question": "Which of the following statements has the correct question tag? (a) I needn't play, needn't I? (b) Let's play, shall we?",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Grammar",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q63",
+   "question": "Which of the following does not exhibit subject – verb agreement?",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Grammar",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q70",
+   "question": "Sathyan knew he had ______ the trail sometime ago, but couldn't remember exactly when he had ______ it. (a) Passed (b) P",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Grammar",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q80",
+   "question": "The term “Compliance” means",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Vocabulary",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q82",
+   "question": "Passage: E-governance reduces physical paper work. Online data storage enhances security. This facilitates faster servic",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  },
+  {
+   "id": "tnpsc-group4-prelims-2025-q89",
+   "question": "A small town of Brooksville is famous for its annual harvest festival, which celebrates the local farming community. The",
+   "subject": "General English",
+   "subjectSource": "manual_review_2026-12-05",
+   "topic": "Reading Comprehension",
+   "topicSource": "manual_review_2026-12-05",
+   "status": "applied",
+   "confidence": "high",
+   "reviewNote": null
+  }
+ ]
+}

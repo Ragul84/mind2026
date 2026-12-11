@@ -1,0 +1,15 @@
+{
+  "slug": "example-tnpsc-sectional-polity",
+  "exam": "tnpsc",
+  "title": "EXAMPLE — TNPSC Polity Sectional",
+  "question_count": 50,
+  "duration_min": 60,
+  "marks_per_question": 1.5,
+  "negative_mark": 0,
+  "sections": [
+    { "id": "polity", "name": "Polity", "count": 50, "pools": ["polity"], "subject": "polity" }
+  ],
+  "difficulty_distribution": { "easy": 0.25, "medium": 0.5, "hard": 0.25 },
+  "historical_weighting": true,
+  "metadata": { "note": "EXAMPLE — historical_weighting only soft-ranks candidates when PYQ heat is supplied." }
+}

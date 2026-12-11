@@ -1,0 +1,1 @@
+require('../questionIdentity.test.js');

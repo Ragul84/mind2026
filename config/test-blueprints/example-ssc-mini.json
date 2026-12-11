@@ -1,0 +1,17 @@
+{
+  "slug": "example-ssc-mini",
+  "exam": "ssc",
+  "title": "EXAMPLE — SSC Mini Mixed",
+  "question_count": 40,
+  "duration_min": 25,
+  "marks_per_question": 2,
+  "negative_mark": 0.5,
+  "sectional_timing": false,
+  "sections": [
+    { "id": "reasoning", "name": "Reasoning", "count": 10, "pools": ["reasoning"] },
+    { "id": "ga", "name": "GA", "count": 10, "pools": ["history", "polity", "geography", "economics", "science", "current_affairs"] },
+    { "id": "quant", "name": "Quant", "count": 10, "pools": ["maths"] },
+    { "id": "english", "name": "English", "count": 10, "pools": ["english"] }
+  ],
+  "metadata": { "note": "EXAMPLE template for SSC-style mini mock." }
+}

@@ -1,0 +1,174 @@
+{
+ "samacheer-class-11-basic-mechanical-engineering-english-book-pdf": [
+  [
+   "6",
+   "Engineering Materials and Heat Treatment",
+   70,
+   83
+  ],
+  [
+   "7",
+   "Hand Tools and Measuring Tools",
+   83,
+   107
+  ],
+  [
+   "8",
+   "Fasteners",
+   107,
+   117
+  ],
+  [
+   "P",
+   "Practicals",
+   143,
+   null
+  ]
+ ],
+ "samacheer-class-12-economics-english-book-pdf": [
+  [
+   "4",
+   "Consumption and Investment Functions",
+   52,
+   76
+  ],
+  [
+   "12",
+   "Introduction to Statistical Methods and Econometrics",
+   257,
+   null
+  ]
+ ],
+ "samacheer-class-8-social-science-english-book-pdf": [
+  [
+   "C1",
+   "How the State Government Works",
+   168,
+   177
+  ],
+  [
+   "C2",
+   "Citizens and Citizenship",
+   177,
+   182
+  ],
+  [
+   "C3",
+   "Understanding Secularism",
+   182,
+   189
+  ],
+  [
+   "C4",
+   "Human Rights and UNO",
+   189,
+   198
+  ],
+  [
+   "C5",
+   "Road Safety Rules and Regulations",
+   198,
+   208
+  ],
+  [
+   "C6",
+   "Defence & Foreign Policy",
+   208,
+   217
+  ],
+  [
+   "C7",
+   "The Judiciary",
+   217,
+   226
+  ]
+ ],
+ "samacheer-class-12-home-science-english-book-pdf": [
+  [
+   "P",
+   "Practicals",
+   220,
+   null
+  ]
+ ],
+ "samacheer-class-12-communicative-english-english-book-pdf": [
+  [
+   "A",
+   "Appendix: Language Skills",
+   {
+    "pdf": 145
+   },
+   {
+    "pdf": 187
+   }
+  ]
+ ],
+ "samacheer-class-6-science-english-term-1-pdf": [
+  [
+   "1",
+   "Measurements",
+   1,
+   14
+  ],
+  [
+   "6",
+   "Health and Hygiene",
+   80,
+   96
+  ],
+  [
+   "7",
+   "Computer - An Introduction",
+   96,
+   107
+  ],
+  [
+   "H1",
+   "What is History?",
+   109,
+   119
+  ],
+  [
+   "H2",
+   "Human Evolution",
+   119,
+   132
+  ],
+  [
+   "H3",
+   "Indus Civilisation",
+   132,
+   149
+  ],
+  [
+   "H4",
+   "Ancient Cities of Tamilagam",
+   149,
+   160
+  ],
+  [
+   "G1",
+   "The Universe and Solar System",
+   160,
+   176
+  ],
+  [
+   "G2",
+   "Land and Oceans",
+   176,
+   192
+  ],
+  [
+   "C1",
+   "Understanding Diversity",
+   192,
+   203
+  ],
+  [
+   "C2",
+   "Achieving Equality",
+   203,
+   null
+  ]
+ ]
+}

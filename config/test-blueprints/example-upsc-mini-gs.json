@@ -1,0 +1,17 @@
+{
+  "slug": "example-upsc-mini-gs",
+  "exam": "upsc",
+  "title": "EXAMPLE — UPSC Mini GS (editorial template)",
+  "question_count": 25,
+  "duration_min": 30,
+  "marks_per_question": 2,
+  "negative_mark": 0.66,
+  "sectional_timing": false,
+  "sections": [
+    { "id": "gs", "name": "General Studies", "count": 25, "pools": ["polity", "history", "geography", "economics", "science", "current_affairs"] }
+  ],
+  "subject_distribution": {},
+  "difficulty_distribution": { "easy": 0.2, "medium": 0.55, "hard": 0.25 },
+  "historical_weighting": false,
+  "metadata": { "note": "EXAMPLE ONLY — replace subject_distribution with editorial numbers before publishing a ranked full mock." }
+}

@@ -1,0 +1,675 @@
+{
+ "note": "Old -> new pyq ids for TNPSC Group 1 2025 (replaced 2026-12-03). No server learner rows used the old ids; this is for device-local notebooks.",
+ "map": {
+  "tnpsc-group1-prelims-2025-pt-C225": {
+   "newId": "tnpsc-group1-prelims-2025-q4",
+   "score": 0.95
+  },
+  "tnpsc-group1-prelims-2025-pt-C226": {
+   "newId": "tnpsc-group1-prelims-2025-q57",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-C227": {
+   "newId": "tnpsc-group1-prelims-2025-q119",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-C228": {
+   "newId": "tnpsc-group1-prelims-2025-q156",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2735": {
+   "newId": "tnpsc-group1-prelims-2025-q10",
+   "score": 0.95
+  },
+  "tnpsc-group1-prelims-2025-pt-E2736": {
+   "newId": "tnpsc-group1-prelims-2025-q19",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2737": {
+   "newId": "tnpsc-group1-prelims-2025-q37",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2738": {
+   "newId": "tnpsc-group1-prelims-2025-q48",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2739": {
+   "newId": "tnpsc-group1-prelims-2025-q49",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2740": {
+   "newId": "tnpsc-group1-prelims-2025-q52",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2741": {
+   "newId": "tnpsc-group1-prelims-2025-q54",
+   "score": 0.91
+  },
+  "tnpsc-group1-prelims-2025-pt-E2742": {
+   "newId": "tnpsc-group1-prelims-2025-q58",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2744": {
+   "newId": "tnpsc-group1-prelims-2025-q60",
+   "score": 0.94
+  },
+  "tnpsc-group1-prelims-2025-pt-E2745": {
+   "newId": "tnpsc-group1-prelims-2025-q61",
+   "score": 0.94
+  },
+  "tnpsc-group1-prelims-2025-pt-E2746": {
+   "newId": "tnpsc-group1-prelims-2025-q62",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2747": {
+   "newId": "tnpsc-group1-prelims-2025-q63",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2748": {
+   "newId": "tnpsc-group1-prelims-2025-q64",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2749": {
+   "newId": "tnpsc-group1-prelims-2025-q65",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2750": {
+   "newId": "tnpsc-group1-prelims-2025-q66",
+   "score": 0.94
+  },
+  "tnpsc-group1-prelims-2025-pt-E2751": {
+   "newId": "tnpsc-group1-prelims-2025-q68",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2752": {
+   "newId": "tnpsc-group1-prelims-2025-q69",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2753": {
+   "newId": "tnpsc-group1-prelims-2025-q70",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-E2754": {
+   "newId": "tnpsc-group1-prelims-2025-q71",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2755": {
+   "newId": "tnpsc-group1-prelims-2025-q72",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2756": {
+   "newId": "tnpsc-group1-prelims-2025-q73",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-E2757": {
+   "newId": "tnpsc-group1-prelims-2025-q144",
+   "score": 0.92
+  },
+  "tnpsc-group1-prelims-2025-pt-E2758": {
+   "newId": "tnpsc-group1-prelims-2025-q146",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-E2759": {
+   "newId": "tnpsc-group1-prelims-2025-q147",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2760": {
+   "newId": "tnpsc-group1-prelims-2025-q148",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-E2761": {
+   "newId": "tnpsc-group1-prelims-2025-q149",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2762": {
+   "newId": "tnpsc-group1-prelims-2025-q151",
+   "score": 0.97
+  },
+  "tnpsc-group1-prelims-2025-pt-E2763": {
+   "newId": "tnpsc-group1-prelims-2025-q152",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2764": {
+   "newId": "tnpsc-group1-prelims-2025-q155",
+   "score": 0.88
+  },
+  "tnpsc-group1-prelims-2025-pt-E2765": {
+   "newId": "tnpsc-group1-prelims-2025-q158",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-E2766": {
+   "newId": "tnpsc-group1-prelims-2025-q160",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2767": {
+   "newId": "tnpsc-group1-prelims-2025-q161",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2768": {
+   "newId": "tnpsc-group1-prelims-2025-q162",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-E2769": {
+   "newId": "tnpsc-group1-prelims-2025-q163",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2770": {
+   "newId": "tnpsc-group1-prelims-2025-q165",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-E2771": {
+   "newId": "tnpsc-group1-prelims-2025-q166",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-E2772": {
+   "newId": "tnpsc-group1-prelims-2025-q167",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-G3342": {
+   "newId": "tnpsc-group1-prelims-2025-q9",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-G3343": {
+   "newId": "tnpsc-group1-prelims-2025-q11",
+   "score": 0.74
+  },
+  "tnpsc-group1-prelims-2025-pt-G3344": {
+   "newId": "tnpsc-group1-prelims-2025-q111",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-G3345": {
+   "newId": "tnpsc-group1-prelims-2025-q113",
+   "score": 0.94
+  },
+  "tnpsc-group1-prelims-2025-pt-G3346": {
+   "newId": "tnpsc-group1-prelims-2025-q114",
+   "score": 0.97
+  },
+  "tnpsc-group1-prelims-2025-pt-G3347": {
+   "newId": "tnpsc-group1-prelims-2025-q157",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4965": {
+   "newId": "tnpsc-group1-prelims-2025-q12",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-H4966": {
+   "newId": "tnpsc-group1-prelims-2025-q13",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4967": {
+   "newId": "tnpsc-group1-prelims-2025-q14",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4968": {
+   "newId": "tnpsc-group1-prelims-2025-q15",
+   "score": 0.86
+  },
+  "tnpsc-group1-prelims-2025-pt-H4969": {
+   "newId": "tnpsc-group1-prelims-2025-q16",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4971": {
+   "newId": "tnpsc-group1-prelims-2025-q18",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4972": {
+   "newId": "tnpsc-group1-prelims-2025-q20",
+   "score": 0.94
+  },
+  "tnpsc-group1-prelims-2025-pt-H4973": {
+   "newId": "tnpsc-group1-prelims-2025-q21",
+   "score": 0.95
+  },
+  "tnpsc-group1-prelims-2025-pt-H4974": {
+   "newId": "tnpsc-group1-prelims-2025-q22",
+   "score": 0.92
+  },
+  "tnpsc-group1-prelims-2025-pt-H4975": {
+   "newId": "tnpsc-group1-prelims-2025-q23",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4976": {
+   "newId": "tnpsc-group1-prelims-2025-q24",
+   "score": 0.95
+  },
+  "tnpsc-group1-prelims-2025-pt-H4977": {
+   "newId": "tnpsc-group1-prelims-2025-q25",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4978": {
+   "newId": "tnpsc-group1-prelims-2025-q29",
+   "score": 0.92
+  },
+  "tnpsc-group1-prelims-2025-pt-H4979": {
+   "newId": "tnpsc-group1-prelims-2025-q30",
+   "score": 0.97
+  },
+  "tnpsc-group1-prelims-2025-pt-H4980": {
+   "newId": "tnpsc-group1-prelims-2025-q40",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4981": {
+   "newId": "tnpsc-group1-prelims-2025-q53",
+   "score": 0.97
+  },
+  "tnpsc-group1-prelims-2025-pt-H4982": {
+   "newId": "tnpsc-group1-prelims-2025-q55",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-H4983": {
+   "newId": "tnpsc-group1-prelims-2025-q56",
+   "score": 0.97
+  },
+  "tnpsc-group1-prelims-2025-pt-H4984": {
+   "newId": "tnpsc-group1-prelims-2025-q75",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4985": {
+   "newId": "tnpsc-group1-prelims-2025-q76",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4986": {
+   "newId": "tnpsc-group1-prelims-2025-q77",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4987": {
+   "newId": "tnpsc-group1-prelims-2025-q78",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4988": {
+   "newId": "tnpsc-group1-prelims-2025-q79",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-H4989": {
+   "newId": "tnpsc-group1-prelims-2025-q80",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4990": {
+   "newId": "tnpsc-group1-prelims-2025-q82",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4991": {
+   "newId": "tnpsc-group1-prelims-2025-q83",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4992": {
+   "newId": "tnpsc-group1-prelims-2025-q84",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4993": {
+   "newId": "tnpsc-group1-prelims-2025-q85",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4994": {
+   "newId": "tnpsc-group1-prelims-2025-q86",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4995": {
+   "newId": "tnpsc-group1-prelims-2025-q87",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4996": {
+   "newId": "tnpsc-group1-prelims-2025-q88",
+   "score": 0.89
+  },
+  "tnpsc-group1-prelims-2025-pt-H4997": {
+   "newId": "tnpsc-group1-prelims-2025-q90",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4998": {
+   "newId": "tnpsc-group1-prelims-2025-q91",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H4999": {
+   "newId": "tnpsc-group1-prelims-2025-q92",
+   "score": 0.92
+  },
+  "tnpsc-group1-prelims-2025-pt-H5000": {
+   "newId": "tnpsc-group1-prelims-2025-q93",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5001": {
+   "newId": "tnpsc-group1-prelims-2025-q115",
+   "score": 0.85
+  },
+  "tnpsc-group1-prelims-2025-pt-H5002": {
+   "newId": "tnpsc-group1-prelims-2025-q116",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5003": {
+   "newId": "tnpsc-group1-prelims-2025-q117",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5004": {
+   "newId": "tnpsc-group1-prelims-2025-q118",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5005": {
+   "newId": "tnpsc-group1-prelims-2025-q120",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5006": {
+   "newId": "tnpsc-group1-prelims-2025-q121",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5007": {
+   "newId": "tnpsc-group1-prelims-2025-q122",
+   "score": 0.87
+  },
+  "tnpsc-group1-prelims-2025-pt-H5008": {
+   "newId": "tnpsc-group1-prelims-2025-q123",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-H5009": {
+   "newId": "tnpsc-group1-prelims-2025-q124",
+   "score": 0.88
+  },
+  "tnpsc-group1-prelims-2025-pt-H5010": {
+   "newId": "tnpsc-group1-prelims-2025-q125",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5011": {
+   "newId": "tnpsc-group1-prelims-2025-q150",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5012": {
+   "newId": "tnpsc-group1-prelims-2025-q164",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5013": {
+   "newId": "tnpsc-group1-prelims-2025-q168",
+   "score": 0.82
+  },
+  "tnpsc-group1-prelims-2025-pt-H5014": {
+   "newId": "tnpsc-group1-prelims-2025-q169",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5015": {
+   "newId": "tnpsc-group1-prelims-2025-q170",
+   "score": 0.97
+  },
+  "tnpsc-group1-prelims-2025-pt-H5016": {
+   "newId": "tnpsc-group1-prelims-2025-q171",
+   "score": 0.97
+  },
+  "tnpsc-group1-prelims-2025-pt-H5017": {
+   "newId": "tnpsc-group1-prelims-2025-q172",
+   "score": 0.98
+  },
+  "tnpsc-group1-prelims-2025-pt-H5018": {
+   "newId": "tnpsc-group1-prelims-2025-q173",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5019": {
+   "newId": "tnpsc-group1-prelims-2025-q174",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5020": {
+   "newId": "tnpsc-group1-prelims-2025-q175",
+   "score": 0.95
+  },
+  "tnpsc-group1-prelims-2025-pt-H5021": {
+   "newId": "tnpsc-group1-prelims-2025-q176",
+   "score": 0.94
+  },
+  "tnpsc-group1-prelims-2025-pt-H5022": {
+   "newId": "tnpsc-group1-prelims-2025-q177",
+   "score": 0.95
+  },
+  "tnpsc-group1-prelims-2025-pt-H5023": {
+   "newId": "tnpsc-group1-prelims-2025-q178",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5024": {
+   "newId": "tnpsc-group1-prelims-2025-q179",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5025": {
+   "newId": "tnpsc-group1-prelims-2025-q180",
+   "score": 0.94
+  },
+  "tnpsc-group1-prelims-2025-pt-H5026": {
+   "newId": "tnpsc-group1-prelims-2025-q181",
+   "score": 0.94
+  },
+  "tnpsc-group1-prelims-2025-pt-H5027": {
+   "newId": "tnpsc-group1-prelims-2025-q182",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5028": {
+   "newId": "tnpsc-group1-prelims-2025-q183",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-H5029": {
+   "newId": "tnpsc-group1-prelims-2025-q184",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-H5030": {
+   "newId": "tnpsc-group1-prelims-2025-q185",
+   "score": 0.95
+  },
+  "tnpsc-group1-prelims-2025-pt-H5031": {
+   "newId": "tnpsc-group1-prelims-2025-q186",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-P2652": {
+   "newId": "tnpsc-group1-prelims-2025-q26",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2653": {
+   "newId": "tnpsc-group1-prelims-2025-q27",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2654": {
+   "newId": "tnpsc-group1-prelims-2025-q28",
+   "score": 0.91
+  },
+  "tnpsc-group1-prelims-2025-pt-P2655": {
+   "newId": "tnpsc-group1-prelims-2025-q33",
+   "score": 0.92
+  },
+  "tnpsc-group1-prelims-2025-pt-P2656": {
+   "newId": "tnpsc-group1-prelims-2025-q34",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2657": {
+   "newId": "tnpsc-group1-prelims-2025-q35",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-P2658": {
+   "newId": "tnpsc-group1-prelims-2025-q36",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2659": {
+   "newId": "tnpsc-group1-prelims-2025-q38",
+   "score": 0.88
+  },
+  "tnpsc-group1-prelims-2025-pt-P2660": {
+   "newId": "tnpsc-group1-prelims-2025-q39",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2661": {
+   "newId": "tnpsc-group1-prelims-2025-q41",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-P2662": {
+   "newId": "tnpsc-group1-prelims-2025-q42",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-P2663": {
+   "newId": "tnpsc-group1-prelims-2025-q43",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2664": {
+   "newId": "tnpsc-group1-prelims-2025-q44",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2665": {
+   "newId": "tnpsc-group1-prelims-2025-q45",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2666": {
+   "newId": "tnpsc-group1-prelims-2025-q46",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2667": {
+   "newId": "tnpsc-group1-prelims-2025-q47",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2668": {
+   "newId": "tnpsc-group1-prelims-2025-q50",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2669": {
+   "newId": "tnpsc-group1-prelims-2025-q51",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2670": {
+   "newId": "tnpsc-group1-prelims-2025-q126",
+   "score": 0.95
+  },
+  "tnpsc-group1-prelims-2025-pt-P2671": {
+   "newId": "tnpsc-group1-prelims-2025-q127",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2672": {
+   "newId": "tnpsc-group1-prelims-2025-q128",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2673": {
+   "newId": "tnpsc-group1-prelims-2025-q129",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2674": {
+   "newId": "tnpsc-group1-prelims-2025-q130",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2675": {
+   "newId": "tnpsc-group1-prelims-2025-q131",
+   "score": 0.97
+  },
+  "tnpsc-group1-prelims-2025-pt-P2676": {
+   "newId": "tnpsc-group1-prelims-2025-q132",
+   "score": 0.97
+  },
+  "tnpsc-group1-prelims-2025-pt-P2677": {
+   "newId": "tnpsc-group1-prelims-2025-q133",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-P2678": {
+   "newId": "tnpsc-group1-prelims-2025-q134",
+   "score": 0.91
+  },
+  "tnpsc-group1-prelims-2025-pt-P2679": {
+   "newId": "tnpsc-group1-prelims-2025-q135",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2680": {
+   "newId": "tnpsc-group1-prelims-2025-q136",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2681": {
+   "newId": "tnpsc-group1-prelims-2025-q137",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2682": {
+   "newId": "tnpsc-group1-prelims-2025-q138",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2683": {
+   "newId": "tnpsc-group1-prelims-2025-q139",
+   "score": 0.87
+  },
+  "tnpsc-group1-prelims-2025-pt-P2684": {
+   "newId": "tnpsc-group1-prelims-2025-q140",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-P2685": {
+   "newId": "tnpsc-group1-prelims-2025-q141",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-P2686": {
+   "newId": "tnpsc-group1-prelims-2025-q142",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-P2687": {
+   "newId": "tnpsc-group1-prelims-2025-q143",
+   "score": 0.88
+  },
+  "tnpsc-group1-prelims-2025-pt-P2688": {
+   "newId": "tnpsc-group1-prelims-2025-q145",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-S4070": {
+   "newId": "tnpsc-group1-prelims-2025-q1",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-S4071": {
+   "newId": "tnpsc-group1-prelims-2025-q2",
+   "score": 0.96
+  },
+  "tnpsc-group1-prelims-2025-pt-S4072": {
+   "newId": "tnpsc-group1-prelims-2025-q3",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-S4073": {
+   "newId": "tnpsc-group1-prelims-2025-q5",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-S4074": {
+   "newId": "tnpsc-group1-prelims-2025-q8",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-S4075": {
+   "newId": "tnpsc-group1-prelims-2025-q32",
+   "score": 0.92
+  },
+  "tnpsc-group1-prelims-2025-pt-S4076": {
+   "newId": "tnpsc-group1-prelims-2025-q106",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-S4077": {
+   "newId": "tnpsc-group1-prelims-2025-q107",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-S4078": {
+   "newId": "tnpsc-group1-prelims-2025-q154",
+   "score": 0.98
+  },
+  "tnpsc-group1-prelims-2025-pt-V1191": {
+   "newId": "tnpsc-group1-prelims-2025-q7",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-V1192": {
+   "newId": "tnpsc-group1-prelims-2025-q31",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-V1193": {
+   "newId": "tnpsc-group1-prelims-2025-q67",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-V1194": {
+   "newId": "tnpsc-group1-prelims-2025-q109",
+   "score": 0.9
+  },
+  "tnpsc-group1-prelims-2025-pt-V1195": {
+   "newId": "tnpsc-group1-prelims-2025-q110",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-V1196": {
+   "newId": "tnpsc-group1-prelims-2025-q112",
+   "score": 0.93
+  },
+  "tnpsc-group1-prelims-2025-pt-V1197": {
+   "newId": "tnpsc-group1-prelims-2025-q153",
+   "score": 1
+  },
+  "tnpsc-group1-prelims-2025-pt-V1198": {
+   "newId": "tnpsc-group1-prelims-2025-q159",
+   "score": 1
+  }
+ },
+ "unmapped": [],
+ "duplicateTargets": []
+}

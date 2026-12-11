@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "skills": {
+    "text-to-lottie": {
+      "source": "diffusionstudio/lottie",
+      "sourceType": "github",
+      "skillPath": "skills/text-to-lottie/SKILL.md",
+      "computedHash": ""
+    },
+    "ui-design": {
+      "source": "uizze.com",
+      "sourceUrl": "https://uizze.com",
+      "sourceType": "well-known",
+      "computedHash": "8e076746e5bd11ad7eb5350ad7b49566a896aa0acd3151dcde9383fe5b6625d1",
+      "wellKnownDigest": "sha256:eaa14cc7ba9d9b30676a480a12095996f33d2242532b5cc63d6f39a5635dd7ca"
+    }
+  }
+}

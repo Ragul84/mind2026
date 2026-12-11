@@ -1,0 +1,962 @@
+{
+ "ncert-class-10-science-science-en-chapter-04-pdf": {
+  "title": "Carbon and its Compounds",
+  "candidate": "Carbon and its Compounds",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-10-science-science-en-chapter-06-pdf": {
+  "title": "Control and Coordination",
+  "candidate": "Control and Coordination",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-10-science-science-en-chapter-08-pdf": {
+  "title": "Heredity",
+  "candidate": "Heredity",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-10-science-science-en-chapter-09-pdf": {
+  "title": "Light – Reflection and Refraction",
+  "candidate": "Light – Reflection and Refraction",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-10-science-science-en-chapter-13-pdf": {
+  "title": "Our Environment",
+  "candidate": "Our Environment",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-10-social-science-contemporary-india-ii-en-chapter-06-pdf": {
+  "title": "Importance of Manufacturing",
+  "candidate": "Importance of Manufacturing",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-10-social-science-india-and-the-contemporary-world-ii-en-chapter-02-pdf": {
+  "title": "Nationalism in India",
+  "candidate": "Nationalism in India",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-10-social-science-india-and-the-contemporary-world-ii-en-chapter-04-pdf": {
+  "title": "The Age of Industrialisation",
+  "candidate": "The Age of Industrialisation",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-11-accountancy-accountancy-ii-en-chapter-02-pdf": {
+  "title": "Financial Statements - II",
+  "candidate": "Financial Statements - II",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-11-chemistry-chemistry-part-ii-en-chapter-01-pdf": {
+  "title": "redox reactions",
+  "candidate": "redox reactions",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-11-geography-fundamental-of-physical-geography-en-chapter-02-pdf": {
+  "title": null,
+  "candidate": "Unit",
+  "method": "pdf_largest_font",
+  "verified": false
+ },
+ "ncert-class-11-geography-fundamental-of-physical-geography-en-chapter-03-pdf": {
+  "title": "Interior of the Earth",
+  "candidate": "Interior of the Earth",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-11-geography-fundamental-of-physical-geography-en-chapter-14-pdf": {
+  "title": null,
+  "candidate": "Unit",
+  "method": "pdf_largest_font",
+  "verified": false
+ },
+ "ncert-class-11-mathematics-mathematics-en-chapter-05-pdf": {
+  "title": "Linear Inequalities",
+  "candidate": "Linear Inequalities",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-11-mathematics-mathematics-en-chapter-06-pdf": {
+  "title": "Permutations and Combinations",
+  "candidate": "Permutations and Combinations",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-11-mathematics-mathematics-en-chapter-07-pdf": {
+  "title": "Binomial Theorem",
+  "candidate": "Binomial Theorem",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-11-physics-physics-part-i-en-chapter-07-pdf": {
+  "title": "Gravitation",
+  "candidate": "Gravitation",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-business-studies-business-studies-i-en-chapter-02-pdf": {
+  "title": "Principles of Management",
+  "candidate": "Principles of Management",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-business-studies-business-studies-i-en-chapter-03-pdf": {
+  "title": "Business Environment",
+  "candidate": "Business Environment",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-economics-introductory-macroeconomics-en-chapter-01-pdf": {
+  "title": null,
+  "candidate": "Introduction",
+  "method": "pdf_largest_font",
+  "verified": false
+ },
+ "ncert-class-12-economics-introductory-macroeconomics-en-chapter-02-pdf": {
+  "title": "National Income Accounting",
+  "candidate": "National Income Accounting",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-economics-introductory-macroeconomics-en-chapter-03-pdf": {
+  "title": "Money and Banking",
+  "candidate": "Money and Banking",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-economics-introductory-macroeconomics-en-chapter-04-pdf": {
+  "title": "Determination of Income and Employment",
+  "candidate": "Determination of Income and Employment",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-12-economics-introductory-macroeconomics-en-chapter-05-pdf": {
+  "title": "Government Budget and the Economy",
+  "candidate": "Government Budget and the Economy",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-12-economics-introductory-macroeconomics-en-chapter-06-pdf": {
+  "title": "Open Economy Macroeconomics",
+  "candidate": "Open Economy Macroeconomics",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-12-economics-introductory-microeconomics-en-chapter-01-pdf": {
+  "title": null,
+  "candidate": "Introduction",
+  "method": "pdf_largest_font",
+  "verified": false
+ },
+ "ncert-class-12-economics-introductory-microeconomics-en-chapter-02-pdf": {
+  "title": "Theory of Consumer Behaviour",
+  "candidate": "Theory of Consumer Behaviour",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-12-economics-introductory-microeconomics-en-chapter-03-pdf": {
+  "title": "Production and Costs",
+  "candidate": "Production and Costs",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-12-economics-introductory-microeconomics-en-chapter-04-pdf": {
+  "title": "The Theory of the Firm under Perfect Competition",
+  "candidate": "The Theory of the Firm under Perfect Competition",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-12-economics-introductory-microeconomics-en-chapter-05-pdf": {
+  "title": "Market Equilibrium",
+  "candidate": "Market Equilibrium",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-12-geography-fundamentals-of-human-geography-en-chapter-03-pdf": {
+  "title": "Human Development",
+  "candidate": "Human Development",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-geography-fundamentals-of-human-geography-en-chapter-04-pdf": {
+  "title": "Primary Activities",
+  "candidate": "Primary Activities",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-geography-fundamentals-of-human-geography-en-chapter-05-pdf": {
+  "title": "Secondary Activities",
+  "candidate": "Secondary Activities",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-geography-fundamentals-of-human-geography-en-chapter-07-pdf": {
+  "title": "Transport and Communication",
+  "candidate": "Transport and Communication",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-geography-fundamentals-of-human-geography-en-chapter-08-pdf": {
+  "title": "International Trade",
+  "candidate": "International Trade",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-geography-practical-work-in-geography-part-ii-en-chapter-04-pdf": {
+  "title": "What is Spatial Information Technology",
+  "candidate": "What is Spatial Information Technology",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-i-en-chapter-01-pdf": {
+  "title": "Bricks, Beads and Bones",
+  "candidate": "Bricks, Beads and Bones",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-i-en-chapter-02-pdf": {
+  "title": "Kings, Farmers and Towns",
+  "candidate": "Kings, Farmers and Towns",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-i-en-chapter-03-pdf": {
+  "title": "Kinship, Caste and Class",
+  "candidate": "Kinship, Caste and Class",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-i-en-chapter-04-pdf": {
+  "title": "Thinkers, Beliefs and Buildings",
+  "candidate": "Thinkers, Beliefs and Buildings",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-ii-en-chapter-01-pdf": {
+  "title": "Through the Eyes of Travellers",
+  "candidate": "Through the Eyes of Travellers",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-ii-en-chapter-02-pdf": {
+  "title": "Bhakti- Sufi Traditions",
+  "candidate": "Bhakti- Sufi Traditions",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-ii-en-chapter-03-pdf": {
+  "title": "An Imperial Capital",
+  "candidate": "An Imperial Capital",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-ii-en-chapter-04-pdf": {
+  "title": "Peasants, Zamindars and the State",
+  "candidate": "Peasants, Zamindars and the State",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-iii-en-chapter-01-pdf": {
+  "title": "Colonialism and the Countryside",
+  "candidate": "Colonialism and the Countryside",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-iii-en-chapter-03-pdf": {
+  "title": "Mahatma Gandhi and the Nationalist Movement",
+  "candidate": "Mahatma Gandhi and the Nationalist Movement",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-history-themes-in-indian-history-iii-en-chapter-04-pdf": {
+  "title": "Framing the Constitution",
+  "candidate": "Framing the Constitution",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-mathematics-mathematics-part-ii-en-chapter-03-pdf": {
+  "title": "Differential Equations",
+  "candidate": "Differential Equations",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-mathematics-mathematics-part-ii-en-chapter-04-pdf": {
+  "title": "Vector Algebra",
+  "candidate": "Vector Algebra",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-12-physics-physics-part-ii-en-chapter-06-pdf": {
+  "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+  "candidate": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-mathematics-ganita-prakash-en-chapter-02-pdf": {
+  "title": "Lines and Angles",
+  "candidate": "Lines and Angles",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-mathematics-ganita-prakash-en-chapter-03-pdf": {
+  "title": "Number Play",
+  "candidate": "Number Play",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-mathematics-ganita-prakash-en-chapter-09-pdf": {
+  "title": "Symmetry",
+  "candidate": "Symmetry",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-science-curiosity-en-chapter-01-pdf": {
+  "title": null,
+  "candidate": "Science",
+  "method": "pdf_largest_font",
+  "verified": false
+ },
+ "ncert-class-6-science-curiosity-en-chapter-02-pdf": {
+  "title": "Diversity in the Living World",
+  "candidate": "Diversity in the Living World",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-science-curiosity-en-chapter-04-pdf": {
+  "title": null,
+  "candidate": "materials only",
+  "method": "pdf_largest_font",
+  "verified": false
+ },
+ "ncert-class-6-science-curiosity-en-chapter-11-pdf": {
+  "title": "Nature’s Treasures",
+  "candidate": "Nature’s Treasures",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-science-curiosity-en-chapter-12-pdf": {
+  "title": "Beyond Earth",
+  "candidate": "Beyond Earth",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-01-pdf": {
+  "title": "Why Social Science",
+  "candidate": "Why Social Science",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-02-pdf": {
+  "title": "Oceans and Continents",
+  "candidate": "Oceans and Continents",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-03-pdf": {
+  "title": "Landforms and Life",
+  "candidate": "Landforms and Life",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-04-pdf": {
+  "title": "Timeline and Sources of History",
+  "candidate": "Timeline and Sources of History",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-05-pdf": {
+  "title": "India, That Is Bharat",
+  "candidate": "India, That Is Bharat",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-06-pdf": {
+  "title": "The Beginnings of Indian Civilisation",
+  "candidate": "The Beginnings of Indian Civilisation",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-07-pdf": {
+  "title": "India’s Cultural Roots",
+  "candidate": "India’s Cultural Roots",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-08-pdf": {
+  "title": "Unity in Diversity, or ‘Many in the One’",
+  "candidate": "Unity in Diversity, or ‘Many in the One’",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-09-pdf": {
+  "title": "Family and Community",
+  "candidate": "Family and Community",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-10-pdf": {
+  "title": "Governance",
+  "candidate": "Governance",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-11-pdf": {
+  "title": "Local Government in Rural Areas",
+  "candidate": "Local Government in Rural Areas",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-12-pdf": {
+  "title": "Local Government in Urban Areas",
+  "candidate": "Local Government in Urban Areas",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-13-pdf": {
+  "title": "The Value of Work",
+  "candidate": "The Value of Work",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-6-social-science-exploring-society-india-and-beyond-en-chapter-14-pdf": {
+  "title": "Economic Activities Around Us",
+  "candidate": "Economic Activities Around Us",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-mathematics-ganita-prakash-en-chapter-02-pdf": {
+  "title": "Arithmetic Expressions",
+  "candidate": "Arithmetic Expressions",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-01-pdf": {
+  "title": "Geographical Diversity of India",
+  "candidate": "Geographical Diversity of India",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-02-pdf": {
+  "title": "Understanding the Weather",
+  "candidate": "Understanding the Weather",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-03-pdf": {
+  "title": "Climates of India",
+  "candidate": "Climates of India",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-04-pdf": {
+  "title": "New Beginnings: Cities and States",
+  "candidate": "New Beginnings: Cities and States",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-05-pdf": {
+  "title": "The Rise of Empires",
+  "candidate": "The Rise of Empires",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-06-pdf": {
+  "title": "The Age of Reorganisation",
+  "candidate": "The Age of Reorganisation",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-07-pdf": {
+  "title": "The Gupta Era: An Age of Tireless Creativity",
+  "candidate": "The Gupta Era: An Age of Tireless Creativity",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-08-pdf": {
+  "title": "How the Land Becomes Sacred",
+  "candidate": "How the Land Becomes Sacred",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-09-pdf": {
+  "title": "From the Rulers to the Ruled: Types of Governments",
+  "candidate": "From the Rulers to the Ruled: Types of Governments",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-10-pdf": {
+  "title": "The Constitution of India — An Introduction",
+  "candidate": "The Constitution of India — An Introduction",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-11-pdf": {
+  "title": "From Barter to Money",
+  "candidate": "From Barter to Money",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-i-en-chapter-12-pdf": {
+  "title": "Understanding Markets",
+  "candidate": "Understanding Markets",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-ii-en-chapter-01-pdf": {
+  "title": "The Story of Indian Farming",
+  "candidate": "The Story of Indian Farming",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-ii-en-chapter-02-pdf": {
+  "title": "India and Her Neighbours",
+  "candidate": "India and Her Neighbours",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-ii-en-chapter-03-pdf": {
+  "title": "Empires and Kingdoms: 6th to 10th Centuries",
+  "candidate": "Empires and Kingdoms: 6th to 10th Centuries",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-ii-en-chapter-04-pdf": {
+  "title": "Turning Tides: 11th and 12th Centuries",
+  "candidate": "Turning Tides: 11th and 12th Centuries",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-ii-en-chapter-05-pdf": {
+  "title": "India, a Home to Many",
+  "candidate": "India, a Home to Many",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-ii-en-chapter-06-pdf": {
+  "title": "The State, the Government, and You",
+  "candidate": "The State, the Government, and You",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-ii-en-chapter-07-pdf": {
+  "title": "Infrastructure: Engine of India’s Development",
+  "candidate": "Infrastructure: Engine of India’s Development",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-7-social-science-exploring-society-india-and-beyond-part-ii-en-chapter-08-pdf": {
+  "title": "Banks and the Magic of Finance",
+  "candidate": "Banks and the Magic of Finance",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-i-en-chapter-01-pdf": {
+  "title": "Asquare and Acube",
+  "candidate": "Asquare and Acube",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-i-en-chapter-02-pdf": {
+  "title": "Power Play",
+  "candidate": "Power Play",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-i-en-chapter-03-pdf": {
+  "title": "Astory of Numbers",
+  "candidate": "Astory of Numbers",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-i-en-chapter-04-pdf": {
+  "title": "Quadrilaterals",
+  "candidate": "Quadrilaterals",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-i-en-chapter-05-pdf": {
+  "title": "Number Play",
+  "candidate": "Number Play",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-i-en-chapter-06-pdf": {
+  "title": "We Distribute, Yet Things Multiply",
+  "candidate": "We Distribute, Yet Things Multiply",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-i-en-chapter-07-pdf": {
+  "title": "Proportional Reasoning-1",
+  "candidate": "Proportional Reasoning-1",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-ii-en-chapter-01-pdf": {
+  "title": "Fractions in Disguise",
+  "candidate": "Fractions in Disguise",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-ii-en-chapter-02-pdf": {
+  "title": "The Baudhāyana- Pythagoras Theorem",
+  "candidate": "The Baudhāyana- Pythagoras Theorem",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-ii-en-chapter-03-pdf": {
+  "title": "Proportional Reasoning–2",
+  "candidate": "Proportional Reasoning–2",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-ii-en-chapter-04-pdf": {
+  "title": "Exploring Some Geometric Themes",
+  "candidate": "Exploring Some Geometric Themes",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-ii-en-chapter-05-pdf": {
+  "title": "Tales By Dots and Lines",
+  "candidate": "Tales By Dots and Lines",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-ii-en-chapter-06-pdf": {
+  "title": "Algebra Play",
+  "candidate": "Algebra Play",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-mathematics-ganita-prakash-part-ii-en-chapter-07-pdf": {
+  "title": "Area",
+  "candidate": "Area",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-science-curiosity-en-chapter-03-pdf": {
+  "title": null,
+  "candidate": "Health",
+  "method": "pdf_largest_font",
+  "verified": false
+ },
+ "ncert-class-8-science-curiosity-en-chapter-12-pdf": {
+  "title": "How Nature Works in Harmony",
+  "candidate": "How Nature Works in Harmony",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-social-science-exploring-society-india-and-beyond-part-i-en-chapter-01-pdf": {
+  "title": "Natural Resources and Their Use",
+  "candidate": "Natural Resources and Their Use",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-social-science-exploring-society-india-and-beyond-part-i-en-chapter-02-pdf": {
+  "title": "Reshaping India’s Political Map",
+  "candidate": "Reshaping India’s Political Map",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-social-science-exploring-society-india-and-beyond-part-i-en-chapter-03-pdf": {
+  "title": "The Rise of the Marathas",
+  "candidate": "The Rise of the Marathas",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-social-science-exploring-society-india-and-beyond-part-i-en-chapter-04-pdf": {
+  "title": "The Colonial Era in India",
+  "candidate": "The Colonial Era in India",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-social-science-exploring-society-india-and-beyond-part-i-en-chapter-05-pdf": {
+  "title": "Universal Franchise and India’s Electoral System",
+  "candidate": "Universal Franchise and India’s Electoral System",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-social-science-exploring-society-india-and-beyond-part-i-en-chapter-06-pdf": {
+  "title": "The Parliamentary System: Legislature and Executive",
+  "candidate": "The Parliamentary System: Legislature and Executive",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-8-social-science-exploring-society-india-and-beyond-part-i-en-chapter-07-pdf": {
+  "title": "Factors of Production",
+  "candidate": "Factors of Production",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-01-pdf": {
+  "title": "Number Systems",
+  "candidate": "Number Systems",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-02-pdf": {
+  "title": "Polynomials",
+  "candidate": "Polynomials",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-03-pdf": {
+  "title": "Coordinate Geometry",
+  "candidate": "Coordinate Geometry",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-04-pdf": {
+  "title": "Linear Equations in Two Variables",
+  "candidate": "Linear Equations in Two Variables",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-05-pdf": {
+  "title": "Introduction to Euclid's Geometry",
+  "candidate": "Introduction to Euclid's Geometry",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-06-pdf": {
+  "title": "Lines and Angles",
+  "candidate": "Lines and Angles",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-07-pdf": {
+  "title": "Triangles",
+  "candidate": "Triangles",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-08-pdf": {
+  "title": "Quadrilaterals",
+  "candidate": "Quadrilaterals",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-09-pdf": {
+  "title": "Circles",
+  "candidate": "Circles",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-10-pdf": {
+  "title": "Heron's Formula",
+  "candidate": "Heron's Formula",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-11-pdf": {
+  "title": "Surface Areas and Volumes",
+  "candidate": "Surface Areas and Volumes",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-mathematics-mathematics-en-chapter-12-pdf": {
+  "title": "Statistics",
+  "candidate": "Statistics",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-01-pdf": {
+  "title": "Matter in Our Surroundings",
+  "candidate": "Matter in Our Surroundings",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-02-pdf": {
+  "title": "Is Matter Around Us Pure?",
+  "candidate": "Is Matter Around Us Pure?",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-03-pdf": {
+  "title": "Atoms and Molecules",
+  "candidate": "Atoms and Molecules",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-04-pdf": {
+  "title": "Structure of the Atom",
+  "candidate": "Structure of the Atom",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-05-pdf": {
+  "title": "The Fundamental Unit of Life",
+  "candidate": "The Fundamental Unit of Life",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-06-pdf": {
+  "title": "Tissues",
+  "candidate": "Tissues",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-07-pdf": {
+  "title": "Motion",
+  "candidate": "Motion",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-08-pdf": {
+  "title": "Force and Laws of Motion",
+  "candidate": "Force and Laws of Motion",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-09-pdf": {
+  "title": "Gravitation",
+  "candidate": "Gravitation",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-10-pdf": {
+  "title": "Work and Energy",
+  "candidate": "Work and Energy",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-11-pdf": {
+  "title": "Sound",
+  "candidate": "Sound",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-science-science-en-chapter-12-pdf": {
+  "title": "Improvement in Food Resources",
+  "candidate": "Improvement in Food Resources",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-social-science-contemporary-india-i-en-chapter-01-pdf": {
+  "title": "India – Size and Location",
+  "candidate": "India – Size and Location",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-contemporary-india-i-en-chapter-02-pdf": {
+  "title": "Physical Features of India",
+  "candidate": "Physical Features of India",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-contemporary-india-i-en-chapter-03-pdf": {
+  "title": "Drainage",
+  "candidate": "Drainage",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-contemporary-india-i-en-chapter-04-pdf": {
+  "title": "Climate",
+  "candidate": "Climate",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-contemporary-india-i-en-chapter-05-pdf": {
+  "title": "Natural Vegetation and Wildlife",
+  "candidate": "Natural Vegetation and Wildlife",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-contemporary-india-i-en-chapter-06-pdf": {
+  "title": "Population",
+  "candidate": "Population",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-democratic-politics-i-en-chapter-01-pdf": {
+  "title": "What is Democracy? Why Democracy",
+  "candidate": "What is Democracy? Why Democracy",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-democratic-politics-i-en-chapter-02-pdf": {
+  "title": "Constitutional Design",
+  "candidate": "Constitutional Design",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-democratic-politics-i-en-chapter-03-pdf": {
+  "title": "Electoral Politics",
+  "candidate": "Electoral Politics",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-democratic-politics-i-en-chapter-04-pdf": {
+  "title": "Working of Institutions",
+  "candidate": "Working of Institutions",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-democratic-politics-i-en-chapter-05-pdf": {
+  "title": "Democratic Rights",
+  "candidate": "Democratic Rights",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-economics-en-chapter-01-pdf": {
+  "title": "The Story of Village Palampur",
+  "candidate": "The Story of Village Palampur",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-economics-en-chapter-02-pdf": {
+  "title": "People as Resource",
+  "candidate": "People as Resource",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-economics-en-chapter-03-pdf": {
+  "title": "Poverty as a Challenge",
+  "candidate": "Poverty as a Challenge",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-economics-en-chapter-04-pdf": {
+  "title": "Food Security in India",
+  "candidate": "Food Security in India",
+  "method": "pdf_largest_font",
+  "verified": true
+ },
+ "ncert-class-9-social-science-india-and-the-contemporary-world-i-en-chapter-01-pdf": {
+  "title": "The French Revolution",
+  "candidate": "The French Revolution",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-social-science-india-and-the-contemporary-world-i-en-chapter-02-pdf": {
+  "title": "Socialism in Europe and the Russian Revolution",
+  "candidate": "Socialism in Europe and the Russian Revolution",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-social-science-india-and-the-contemporary-world-i-en-chapter-03-pdf": {
+  "title": "Nazism and the Rise of Hitler",
+  "candidate": "Nazism and the Rise of Hitler",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-social-science-india-and-the-contemporary-world-i-en-chapter-04-pdf": {
+  "title": "Forest Society and Colonialism",
+  "candidate": "Forest Society and Colonialism",
+  "method": "hand",
+  "verified": true
+ },
+ "ncert-class-9-social-science-india-and-the-contemporary-world-i-en-chapter-05-pdf": {
+  "title": "Pastoralists in the Modern World",
+  "candidate": "Pastoralists in the Modern World",
+  "method": "hand",
+  "verified": true
+ }
+}

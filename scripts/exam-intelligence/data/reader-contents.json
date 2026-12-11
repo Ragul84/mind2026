@@ -1,0 +1,562 @@
+{
+ "class-10/english/english/book.pdf": [
+  {
+   "unit": 1,
+   "kind": "Prose",
+   "title": "His First Flight",
+   "page": 2
+  },
+  {
+   "unit": 1,
+   "kind": "Poem",
+   "title": "Life",
+   "page": 17
+  },
+  {
+   "unit": 1,
+   "kind": "Supplementary",
+   "title": "The Tempest",
+   "page": 21
+  },
+  {
+   "unit": 2,
+   "kind": "Prose",
+   "title": "The Night the Ghost Got In",
+   "page": 30
+  },
+  {
+   "unit": 2,
+   "kind": "Poem",
+   "title": "The Grumble Family",
+   "page": 45
+  },
+  {
+   "unit": 2,
+   "kind": "Supplementary",
+   "title": "Zigzag",
+   "page": 50
+  },
+  {
+   "unit": 3,
+   "kind": "Prose",
+   "title": "Empowered Women Navigating the World",
+   "page": 60
+  },
+  {
+   "unit": 3,
+   "kind": "Poem",
+   "title": "I am Every Woman",
+   "page": 84
+  },
+  {
+   "unit": 3,
+   "kind": "Supplementary",
+   "title": "The Story of Mulan",
+   "page": 88
+  },
+  {
+   "unit": 4,
+   "kind": "Prose",
+   "title": "The Attic",
+   "page": 94
+  },
+  {
+   "unit": 4,
+   "kind": "Poem",
+   "title": "The Ant and the Cricket",
+   "page": 115
+  },
+  {
+   "unit": 4,
+   "kind": "Supplementary",
+   "title": "The Aged Mother",
+   "page": 120
+  },
+  {
+   "unit": 5,
+   "kind": "Prose",
+   "title": "Tech Bloomers",
+   "page": 126
+  },
+  {
+   "unit": 5,
+   "kind": "Poem",
+   "title": "The Secret of the Machines",
+   "page": 148
+  },
+  {
+   "unit": 5,
+   "kind": "Supplementary",
+   "title": "A day in 2889 of an American Journalist",
+   "page": 153
+  },
+  {
+   "unit": 6,
+   "kind": "Prose",
+   "title": "The Last Lesson",
+   "page": 162
+  },
+  {
+   "unit": 6,
+   "kind": "Poem",
+   "title": "No Men Are Foreign",
+   "page": 179
+  },
+  {
+   "unit": 6,
+   "kind": "Supplementary",
+   "title": "The Little Hero of Holland",
+   "page": 183
+  },
+  {
+   "unit": 7,
+   "kind": "Prose",
+   "title": "The Dying Detective",
+   "page": 189
+  },
+  {
+   "unit": 7,
+   "kind": "Poem",
+   "title": "The House on Elm Street",
+   "page": 202
+  },
+  {
+   "unit": 7,
+   "kind": "Supplementary",
+   "title": "A Dilemma",
+   "page": 205
+  }
+ ],
+ "class-9/english/english/book.pdf": [
+  {
+   "unit": 1,
+   "kind": "Prose",
+   "title": "Learning the Game",
+   "page": 1
+  },
+  {
+   "unit": 1,
+   "kind": "Poem",
+   "title": "Stopping by Woods on a Snowy Evening",
+   "page": 18
+  },
+  {
+   "unit": 1,
+   "kind": "Supplementary",
+   "title": "The Envious Neighbour",
+   "page": 22
+  },
+  {
+   "unit": 2,
+   "kind": "Prose",
+   "title": "I can’t Climb Trees Anymore",
+   "page": 28
+  },
+  {
+   "unit": 2,
+   "kind": "Poem",
+   "title": "A Poison Tree",
+   "page": 38
+  },
+  {
+   "unit": 2,
+   "kind": "Supplementary",
+   "title": "The Fun They Had",
+   "page": 43
+  },
+  {
+   "unit": 3,
+   "kind": "Drama",
+   "title": "Old Man River",
+   "page": 50
+  },
+  {
+   "unit": 3,
+   "kind": "Poem",
+   "title": "On Killing a Tree",
+   "page": 74
+  },
+  {
+   "unit": 3,
+   "kind": "Supplementary",
+   "title": "Earthquake",
+   "page": 82
+  },
+  {
+   "unit": 4,
+   "kind": "Prose",
+   "title": "Seventeen Oranges",
+   "page": 88
+  },
+  {
+   "unit": 4,
+   "kind": "Poem",
+   "title": "The Spider and the Fly",
+   "page": 102
+  },
+  {
+   "unit": 4,
+   "kind": "Supplementary",
+   "title": "The Cat and the Painkiller",
+   "page": 108
+  },
+  {
+   "unit": 5,
+   "kind": "Prose",
+   "title": "Water – The Elixir of Life",
+   "page": 117
+  },
+  {
+   "unit": 5,
+   "kind": "Poem",
+   "title": "The River",
+   "page": 141
+  },
+  {
+   "unit": 5,
+   "kind": "Supplementary",
+   "title": "Little Cyclone: The Story of a Grizzly Cub",
+   "page": 146
+  },
+  {
+   "unit": 6,
+   "kind": "Prose",
+   "title": "From Zero to Infinity",
+   "page": 152
+  },
+  {
+   "unit": 6,
+   "kind": "Poem",
+   "title": "The Comet",
+   "page": 164
+  },
+  {
+   "unit": 6,
+   "kind": "Supplementary",
+   "title": "Mother’s Voice",
+   "page": 170
+  },
+  {
+   "unit": 7,
+   "kind": "Prose",
+   "title": "A Birthday Letter",
+   "page": 177
+  },
+  {
+   "unit": 7,
+   "kind": "Poem",
+   "title": "The Stick-together Families",
+   "page": 190
+  },
+  {
+   "unit": 7,
+   "kind": "Supplementary",
+   "title": "The Christmas Truce",
+   "page": 196
+  }
+ ],
+ "class-11/english/english/book.pdf": [
+  {
+   "unit": 1,
+   "kind": "Prose",
+   "title": "The Portrait of a Lady",
+   "page": 1
+  },
+  {
+   "unit": 1,
+   "kind": "Poem",
+   "title": "Once Upon a Time",
+   "page": 20
+  },
+  {
+   "unit": 1,
+   "kind": "Supplementary",
+   "title": "After Twenty Years",
+   "page": 27
+  },
+  {
+   "unit": 2,
+   "kind": "Prose",
+   "title": "The Queen of Boxing",
+   "page": 34
+  },
+  {
+   "unit": 2,
+   "kind": "Poem",
+   "title": "Confessions of a Born Spectator",
+   "page": 53
+  },
+  {
+   "unit": 2,
+   "kind": "Supplementary",
+   "title": "A Shot in the Dark",
+   "page": 58
+  },
+  {
+   "unit": 3,
+   "kind": "Prose",
+   "title": "Forgetting",
+   "page": 66
+  },
+  {
+   "unit": 3,
+   "kind": "Poem",
+   "title": "Lines Written in the Early Spring",
+   "page": 85
+  },
+  {
+   "unit": 3,
+   "kind": "Supplementary",
+   "title": "The First Patient (play)",
+   "page": 90
+  },
+  {
+   "unit": 4,
+   "kind": "Prose",
+   "title": "Tight Corners",
+   "page": 104
+  },
+  {
+   "unit": 4,
+   "kind": "Poem",
+   "title": "Macavity - The Mystery Cat",
+   "page": 126
+  },
+  {
+   "unit": 4,
+   "kind": "Supplementary",
+   "title": "With the Photographer",
+   "page": 132
+  },
+  {
+   "unit": 5,
+   "kind": "Prose",
+   "title": "The Convocation Address",
+   "page": 138
+  },
+  {
+   "unit": 5,
+   "kind": "Poem",
+   "title": "Everest is not the Only Peak",
+   "page": 156
+  },
+  {
+   "unit": 5,
+   "kind": "Supplementary",
+   "title": "The Singing Lesson",
+   "page": 160
+  },
+  {
+   "unit": 6,
+   "kind": "Prose",
+   "title": "The Accidental Tourist",
+   "page": 168
+  },
+  {
+   "unit": 6,
+   "kind": "Poem",
+   "title": "The Hollow Crown",
+   "page": 183
+  },
+  {
+   "unit": 6,
+   "kind": "Supplementary",
+   "title": "The Never Never Nest (Play)",
+   "page": 190
+  }
+ ],
+ "class-12/english/english/book.pdf": [
+  {
+   "unit": 1,
+   "kind": "Prose",
+   "title": "Two Gentlemen of Verona",
+   "page": 1
+  },
+  {
+   "unit": 1,
+   "kind": "Poem",
+   "title": "The Castle",
+   "page": 19
+  },
+  {
+   "unit": 1,
+   "kind": "Supplementary",
+   "title": "God Sees the Truth but Waits",
+   "page": 24
+  },
+  {
+   "unit": 2,
+   "kind": "Prose",
+   "title": "A Nice Cup of Tea",
+   "page": 34
+  },
+  {
+   "unit": 2,
+   "kind": "Poem",
+   "title": "Our Casuarina Tree",
+   "page": 52
+  },
+  {
+   "unit": 2,
+   "kind": "Supplementary",
+   "title": "Life of Pi",
+   "page": 58
+  },
+  {
+   "unit": 3,
+   "kind": "Prose",
+   "title": "In Celebration of Being Alive",
+   "page": 67
+  },
+  {
+   "unit": 3,
+   "kind": "Poem",
+   "title": "All the World’s a Stage",
+   "page": 88
+  },
+  {
+   "unit": 3,
+   "kind": "Supplementary",
+   "title": "The Hour of Truth (Play)",
+   "page": 95
+  },
+  {
+   "unit": 4,
+   "kind": "Prose",
+   "title": "The Summit",
+   "page": 111
+  },
+  {
+   "unit": 4,
+   "kind": "Poem",
+   "title": "Ulysses",
+   "page": 127
+  },
+  {
+   "unit": 4,
+   "kind": "Supplementary",
+   "title": "The Midnight Visitor",
+   "page": 135
+  },
+  {
+   "unit": 5,
+   "kind": "Prose",
+   "title": "The Chair",
+   "page": 142
+  },
+  {
+   "unit": 5,
+   "kind": "Poem",
+   "title": "A Father to his Son",
+   "page": 162
+  },
+  {
+   "unit": 5,
+   "kind": "Supplementary",
+   "title": "All Summer in a Day",
+   "page": 169
+  },
+  {
+   "unit": 6,
+   "kind": "Prose",
+   "title": "On the Rule of the Road",
+   "page": 178
+  },
+  {
+   "unit": 6,
+   "kind": "Poem",
+   "title": "Incident of the French Camp",
+   "page": 190
+  },
+  {
+   "unit": 6,
+   "kind": "Supplementary",
+   "title": "Remember Caesar (Play)",
+   "page": 196
+  }
+ ],
+ "class-11/communicative-english/english/book.pdf": [
+  {
+   "unit": 1,
+   "kind": "Chapter",
+   "title": "Travel and Tourism: ‘I Would Like To Rise And Go!’",
+   "page": 1
+  },
+  {
+   "unit": 2,
+   "kind": "Chapter",
+   "title": "English For the Workplace: ‘Think Globally! Act Locally!’",
+   "page": 18
+  },
+  {
+   "unit": 3,
+   "kind": "Chapter",
+   "title": "Confronting Critical Situations: Dare the Waves!",
+   "page": 48
+  },
+  {
+   "unit": 4,
+   "kind": "Chapter",
+   "title": "Brave the Challenge: You Can Make A Difference",
+   "page": 67
+  },
+  {
+   "unit": 5,
+   "kind": "Chapter",
+   "title": "Mass Media: Reaching Beyond The Horizon",
+   "page": 89
+  },
+  {
+   "unit": 6,
+   "kind": "Chapter",
+   "title": "Responding to the World Around You: Spare A Thought",
+   "page": 106
+  }
+ ],
+ "class-12/communicative-english/english/book.pdf": [
+  {
+   "unit": 1,
+   "kind": "Chapter",
+   "title": "Human Values: In Harmony with the World",
+   "page": 1
+  },
+  {
+   "unit": 2,
+   "kind": "Chapter",
+   "title": "English For the Workplace: Improve Your Connectivity",
+   "page": 14
+  },
+  {
+   "unit": 3,
+   "kind": "Chapter",
+   "title": "Road Safety: Have Another Day",
+   "page": 35
+  },
+  {
+   "unit": 4,
+   "kind": "Chapter",
+   "title": "Art and Literature: Celebrations of Expressions",
+   "page": 51
+  },
+  {
+   "unit": 5,
+   "kind": "Chapter",
+   "title": "Civic Sense: Better Together",
+   "page": 92
+  },
+  {
+   "unit": 6,
+   "kind": "Chapter",
+   "title": "Mystery and Adventure: Mission Possible",
+   "page": 114
+  },
+  {
+   "unit": 0,
+   "kind": "End",
+   "title": "Listening Passages",
+   "page": 134
+  }
+ ],
+ "class-6/english/english/term-2.pdf": [],
+ "class-7/english/english/term-1.pdf": []
+}
