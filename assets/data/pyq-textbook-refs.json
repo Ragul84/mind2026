@@ -1,0 +1,87 @@
+{
+ "note": "Reviewed PYQ -> textbook chapter references only (approved 2026-12-03). Add more only after review. Shape: refs[pyqId] = { board, class_level, chapter, source_id, evidence, reviewed }.",
+ "refs": {
+  "tnpsc-group1-prelims-2025-q45": {
+   "board": "ncert",
+   "class_level": 11,
+   "chapter": "Chapter 1: Constitution: Why and How?",
+   "source_id": "ncert-class-11-political-science-india-constitution-at-work-en-chapter-01-pdf",
+   "evidence": "Chapter borrowed-features table: Canadian Constitution, quasi-federal form with strong centre.",
+   "reviewed": "2026-12-03 · approved by owner",
+   "book": "Indian Constitution at Work"
+  },
+  "upsc-cse-prelims-2020-gs1-fixed-q12": {
+   "board": "ncert",
+   "class_level": 11,
+   "chapter": "Chapter 2: Rights in the Indian Constitution",
+   "source_id": "ncert-class-11-political-science-india-constitution-at-work-en-chapter-02-pdf",
+   "evidence": "Chapter: Directive Principles goals - welfare of the people.",
+   "reviewed": "2026-12-03 · approved by owner",
+   "book": "Indian Constitution at Work"
+  },
+  "upsc-cse-prelims-2020-gs1-fixed-q15": {
+   "board": "ncert",
+   "class_level": 11,
+   "chapter": "Chapter 4: Executive",
+   "source_id": "ncert-class-11-political-science-india-constitution-at-work-en-chapter-04-pdf",
+   "evidence": "Chapter: administration implements decisions; bureaucracy as the implementing machinery.",
+   "reviewed": "2026-12-03 · approved by owner",
+   "book": "Indian Constitution at Work"
+  },
+  "upsc-cse-prelims-2020-gs1-fixed-q18": {
+   "board": "ncert",
+   "class_level": 11,
+   "chapter": "Chapter 2: Rights in the Indian Constitution",
+   "source_id": "ncert-class-11-political-science-india-constitution-at-work-en-chapter-02-pdf",
+   "evidence": "Chapter: Directive Principles are non-justiciable, cannot be enforced by the judiciary.",
+   "reviewed": "2026-12-03 · approved by owner",
+   "book": "Indian Constitution at Work"
+  },
+  "upsc-cse-prelims-2020-gs1-fixed-q23": {
+   "board": "ncert",
+   "class_level": 11,
+   "chapter": "Chapter 1: Indian Economy on the Eve of Independence",
+   "source_id": "ncert-class-11-economics-indian-economic-development-en-chapter-01-pdf",
+   "evidence": "Chapter: handicraft industries declined under colonial rule.",
+   "reviewed": "2026-12-03 · approved by owner",
+   "book": "Indian Economic Development"
+  },
+  "upsc-cse-prelims-2020-gs1-fixed-q4": {
+   "board": "ncert",
+   "class_level": 11,
+   "chapter": "Chapter 2: Rights in the Indian Constitution",
+   "source_id": "ncert-class-11-political-science-india-constitution-at-work-en-chapter-02-pdf",
+   "evidence": "Chapter lists Abolition of Untouchability under Right to Equality.",
+   "reviewed": "2026-12-03 · approved by owner",
+   "book": "Indian Constitution at Work"
+  },
+  "upsc-cse-prelims-2020-gs1-fixed-q7": {
+   "board": "ncert",
+   "class_level": 11,
+   "chapter": "Chapter 1: Constitution: Why and How?",
+   "source_id": "ncert-class-11-political-science-india-constitution-at-work-en-chapter-01-pdf",
+   "evidence": "Chapter: constitutions limit the power of government.",
+   "reviewed": "2026-12-03 · approved by owner",
+   "book": "Indian Constitution at Work"
+  },
+  "upsc-cse-prelims-2025-gs1-fixed-q25": {
+   "board": "ncert",
+   "class_level": 11,
+   "chapter": "Chapter 4: Distribution of Oceans and Continents",
+   "source_id": "ncert-class-11-geography-fundamental-of-physical-geography-en-chapter-04-pdf",
+   "evidence": "Chapter states the Brazil-West Africa rock belt match verbatim.",
+   "reviewed": "2026-12-03 · approved by owner",
+   "book": "Fundamentals of Physical Geography"
+  },
+  "tnpsc-group1-prelims-2025-q7": {
+   "board": "ncert",
+   "class_level": 12,
+   "book": "Biology",
+   "chapter": "Chapter 8: Microbes in Human Welfare",
+   "source_id": "ncert-class-12-biology-biology-en-chapter-08-pdf",
+   "chunk_id": "ncert-class-12-biology-biology-en-chapter-08-pdf:0019",
+   "evidence": "BOD is the oxygen consumed if all organic matter in a litre of water were oxidised by bacteria; the BOD test measures oxygen uptake by micro-organisms.",
+   "reviewed": "2026-12-03 · approved by owner"
+  }
+ }
+}

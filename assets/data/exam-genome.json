@@ -1,0 +1,753 @@
+{
+ "generatedFrom": "mindgains-waitlist scripts/data/pyq.json",
+ "method": "Case-insensitive literal regular-expression matches over question stems and options. This is exploratory phrase matching, not validated topic classification or comprehensive syllabus weightage. A question can match several topics. Matching can miss synonyms, translations and implicit concepts.",
+ "answerProvenance": "Only records tagged src=key are included in the official-key analysis.",
+ "exams": [
+  {
+   "exam": "UPSC",
+   "scope": "Available official-key records",
+   "questions": 1492,
+   "fromYear": 2011,
+   "toYear": 2025,
+   "topics": [
+    {
+     "subject": "Geography",
+     "topic": "Climate and Monsoon",
+     "count": 59,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Parliament",
+     "count": 47,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Environment",
+     "topic": "Biodiversity and Conservation",
+     "count": 46,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2025
+     ]
+    },
+    {
+     "subject": "Environment",
+     "topic": "Climate Change",
+     "count": 43,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Economy",
+     "topic": "Banking and Monetary Policy",
+     "count": 38,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "History",
+     "topic": "Ancient India",
+     "count": 31,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Science and Technology",
+     "topic": "Biology and Health",
+     "count": 31,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "History",
+     "topic": "Modern India",
+     "count": 25,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2019,
+      2021,
+      2023,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Fundamental Rights",
+     "count": 22,
+     "years": [
+      2011,
+      2013,
+      2015,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Geography",
+     "topic": "Indian Rivers and Drainage",
+     "count": 21,
+     "years": [
+      2011,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2019,
+      2021,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Science and Technology",
+     "topic": "Space and Satellites",
+     "count": 20,
+     "years": [
+      2011,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2025
+     ]
+    },
+    {
+     "subject": "Economy",
+     "topic": "Public Finance",
+     "count": 19,
+     "years": [
+      2011,
+      2012,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Directive Principles",
+     "count": 18,
+     "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2017,
+      2018,
+      2020,
+      2021,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Geography",
+     "topic": "Landforms and Earth Processes",
+     "count": 17,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2016,
+      2018,
+      2019,
+      2020,
+      2021,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "History",
+     "topic": "Medieval India",
+     "count": 11,
+     "years": [
+      2012,
+      2019,
+      2021,
+      2022,
+      2023
+     ]
+    },
+    {
+     "subject": "History",
+     "topic": "Art and Culture",
+     "count": 11,
+     "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2021,
+      2022,
+      2023
+     ]
+    },
+    {
+     "subject": "Science and Technology",
+     "topic": "Energy and Materials",
+     "count": 10,
+     "years": [
+      2011,
+      2012,
+      2015,
+      2016,
+      2018,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Economy",
+     "topic": "National Income",
+     "count": 9,
+     "years": [
+      2011,
+      2012,
+      2013,
+      2015,
+      2017,
+      2018
+     ]
+    },
+    {
+     "subject": "Economy",
+     "topic": "External Sector",
+     "count": 9,
+     "years": [
+      2011,
+      2013,
+      2017,
+      2019,
+      2022
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Fundamental Duties",
+     "count": 8,
+     "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2017,
+      2020,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Constitutional Amendments",
+     "count": 7,
+     "years": [
+      2013,
+      2017,
+      2018,
+      2019,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Constitutional Preamble",
+     "count": 6,
+     "years": [
+      2014,
+      2015,
+      2017,
+      2020
+     ]
+    },
+    {
+     "subject": "Environment",
+     "topic": "Pollution and Environmental Protection",
+     "count": 2,
+     "years": [
+      2021,
+      2025
+     ]
+    }
+   ]
+  },
+  {
+   "exam": "TNPSC",
+   "scope": "Non-Tamil slugged records; literal English phrase matching only",
+   "questions": 3393,
+   "fromYear": 2012,
+   "toYear": 2025,
+   "topics": [
+    {
+     "subject": "History",
+     "topic": "Ancient India",
+     "count": 61,
+     "years": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Fundamental Rights",
+     "count": 45,
+     "years": [
+      2013,
+      2014,
+      2015,
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "History",
+     "topic": "Modern India",
+     "count": 40,
+     "years": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Geography",
+     "topic": "Climate and Monsoon",
+     "count": 35,
+     "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2017,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Geography",
+     "topic": "Indian Rivers and Drainage",
+     "count": 32,
+     "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2019,
+      2021,
+      2022,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Directive Principles",
+     "count": 25,
+     "years": [
+      2013,
+      2014,
+      2015,
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Parliament",
+     "count": 25,
+     "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2019,
+      2022,
+      2025
+     ]
+    },
+    {
+     "subject": "Science and Technology",
+     "topic": "Space and Satellites",
+     "count": 24,
+     "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Science and Technology",
+     "topic": "Biology and Health",
+     "count": 22,
+     "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Economy",
+     "topic": "Public Finance",
+     "count": 20,
+     "years": [
+      2014,
+      2015,
+      2019,
+      2021,
+      2022,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Economy",
+     "topic": "Banking and Monetary Policy",
+     "count": 16,
+     "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Economy",
+     "topic": "National Income",
+     "count": 14,
+     "years": [
+      2013,
+      2014,
+      2017,
+      2019,
+      2021,
+      2022,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Constitutional Amendments",
+     "count": 12,
+     "years": [
+      2013,
+      2015,
+      2019,
+      2021,
+      2022,
+      2024
+     ]
+    },
+    {
+     "subject": "Environment",
+     "topic": "Climate Change",
+     "count": 12,
+     "years": [
+      2012,
+      2013,
+      2019,
+      2021,
+      2022,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Geography",
+     "topic": "Landforms and Earth Processes",
+     "count": 11,
+     "years": [
+      2013,
+      2014,
+      2015,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Fundamental Duties",
+     "count": 9,
+     "years": [
+      2013,
+      2015,
+      2017,
+      2019,
+      2021,
+      2022,
+      2024
+     ]
+    },
+    {
+     "subject": "History",
+     "topic": "Medieval India",
+     "count": 9,
+     "years": [
+      2014,
+      2016,
+      2017,
+      2019,
+      2021,
+      2022,
+      2024
+     ]
+    },
+    {
+     "subject": "Environment",
+     "topic": "Biodiversity and Conservation",
+     "count": 8,
+     "years": [
+      2013,
+      2014,
+      2021,
+      2022
+     ]
+    },
+    {
+     "subject": "Science and Technology",
+     "topic": "Energy and Materials",
+     "count": 8,
+     "years": [
+      2013,
+      2014,
+      2017,
+      2022,
+      2023,
+      2024
+     ]
+    },
+    {
+     "subject": "History",
+     "topic": "Art and Culture",
+     "count": 6,
+     "years": [
+      2013,
+      2015,
+      2019,
+      2021,
+      2022
+     ]
+    },
+    {
+     "subject": "Environment",
+     "topic": "Pollution and Environmental Protection",
+     "count": 5,
+     "years": [
+      2014,
+      2019,
+      2024,
+      2025
+     ]
+    },
+    {
+     "subject": "Economy",
+     "topic": "External Sector",
+     "count": 3,
+     "years": [
+      2014,
+      2022,
+      2025
+     ]
+    },
+    {
+     "subject": "Polity",
+     "topic": "Constitutional Preamble",
+     "count": 1,
+     "years": [
+      2019
+     ]
+    }
+   ]
+  }
+ ]
+}
